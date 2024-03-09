@@ -1,0 +1,29 @@
+# Build output
+target/
+*.class
+*.jar
+*.jar.original
+*.war
+
+# Maven
+.mvn/
+!/.mvn/wrapper/maven-wrapper.jar
+*.lst
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
