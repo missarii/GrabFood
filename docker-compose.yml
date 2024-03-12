@@ -1,3 +1,17 @@
 version: '3.8'
 
 services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: grabfood-postgres
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: grabfood
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: grabfood_db
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    networks:
+      - grabfood-network
+
