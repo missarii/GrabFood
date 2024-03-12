@@ -11,3 +11,10 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
 
+    <groupId>com.grabfood</groupId>
+    <artifactId>grabfood-platform</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <name>grabfood-platform</name>
+    <description>GrabFood Platform Parent Project</description>
+
