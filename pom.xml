@@ -18,3 +18,4 @@
     <name>grabfood-platform</name>
     <description>GrabFood Platform Parent Project</description>
 
+    <modules>
