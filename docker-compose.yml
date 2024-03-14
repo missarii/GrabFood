@@ -16,3 +16,4 @@ services:
       - grabfood-network
 
   redis:
+    image: redis:7-alpine
