@@ -31,3 +31,4 @@
         <module>rating-service</module>
     </modules>
 
+    <properties>
