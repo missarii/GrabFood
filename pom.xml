@@ -39,3 +39,4 @@
     </properties>
 
     <dependencyManagement>
+        <dependencies>
