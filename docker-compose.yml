@@ -69,3 +69,7 @@ networks:
   grabfood-network:
     driver: bridge
 
+volumes:
+  postgres-data:
+  redis-data:
+  elasticsearch-data:
