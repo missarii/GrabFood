@@ -6,3 +6,5 @@ public class AuthRequest {
     private String email;
     private User.Role role;
 
+    public AuthRequest() {}
+
