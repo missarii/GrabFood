@@ -8,3 +8,4 @@ public class AuthRequest {
 
     public AuthRequest() {}
 
+    public String getUsername() { return username; }
