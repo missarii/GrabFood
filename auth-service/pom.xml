@@ -12,3 +12,4 @@
     <artifactId>auth-service</artifactId>
 
     <dependencies>
+        <dependency>
