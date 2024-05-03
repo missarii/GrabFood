@@ -23,3 +23,7 @@ public class User {
     @Enumerated(EnumType.STRING)
     private Role role;
 
+    public enum Role {
+        CONSUMER, MERCHANT, DRIVER, ADMIN
+    }
+
