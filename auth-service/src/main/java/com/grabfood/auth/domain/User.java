@@ -27,3 +27,5 @@ public class User {
         CONSUMER, MERCHANT, DRIVER, ADMIN
     }
 
+    public User() {}
+
