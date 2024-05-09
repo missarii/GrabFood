@@ -31,3 +31,4 @@ public class AuthController {
             return ResponseEntity.badRequest().body("Username already exists");
         }
 
+        User user = new User();
