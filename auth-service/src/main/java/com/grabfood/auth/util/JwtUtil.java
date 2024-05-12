@@ -43,3 +43,4 @@ public class JwtUtil {
                 .getBody();
     }
 
+    public String generateToken(String username, String role) {
