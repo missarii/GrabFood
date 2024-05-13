@@ -37,3 +37,7 @@ public class AuthController {
         user.setEmail(request.getEmail());
         user.setRole(request.getRole() != null ? request.getRole() : User.Role.CONSUMER);
         
+        userRepository.save(user);
+        return ResponseEntity.ok("User registered successfully");
+    }
+
