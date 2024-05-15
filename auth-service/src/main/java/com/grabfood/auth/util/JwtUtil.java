@@ -49,3 +49,4 @@ public class JwtUtil {
         return createToken(claims, username);
     }
 
+    private String createToken(Map<String, Object> claims, String subject) {
