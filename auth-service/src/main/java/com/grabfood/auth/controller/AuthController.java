@@ -43,3 +43,14 @@ public class AuthController {
 
     @PostMapping("/login")
     public ResponseEntity<?> login(@RequestBody AuthRequest request) {
+        Optional<User> userOpt = userRepository.findByUsername(request.getUsername());
+        if (userOpt.isPresent()) {
+            User user = userOpt.get();
+            if (passwordEncoder.matches(request.getPassword(), user.getPassword())) {
+                String token = jwtUtil.generateToken(user.getUsername(), user.getRole().name());
+                return ResponseEntity.ok(new AuthResponse(token, user.getUsername()));
+            }
+        }
+        return ResponseEntity.status(401).body("Invalid username or password");
+    }
+}
