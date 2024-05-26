@@ -1,2 +1,6 @@
 package com.grabfood.merchant.repository;
 
+import com.grabfood.merchant.domain.MenuItem;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
