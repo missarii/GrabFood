@@ -1,2 +1,12 @@
 package com.grabfood.merchant.controller;
 
+import com.grabfood.merchant.domain.Category;
+import com.grabfood.merchant.domain.MenuItem;
+import com.grabfood.merchant.domain.Merchant;
+import com.grabfood.merchant.repository.CategoryRepository;
+import com.grabfood.merchant.repository.MenuItemRepository;
+import com.grabfood.merchant.repository.MerchantRepository;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
