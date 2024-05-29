@@ -4,3 +4,7 @@ import jakarta.persistence.*;
 import java.math.BigDecimal;
 import java.util.UUID;
 
+@Entity
+@Table(name = "menu_items")
+public class MenuItem {
+
