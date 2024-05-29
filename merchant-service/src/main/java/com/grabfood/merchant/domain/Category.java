@@ -7,3 +7,7 @@ import java.util.UUID;
 @Table(name = "categories")
 public class Category {
 
+    @Id
+    @GeneratedValue(strategy = GenerationType.UUID)
+    private UUID id;
+
