@@ -8,3 +8,7 @@ import java.time.LocalTime;
 @Table(name = "merchants")
 public class Merchant {
 
+    @Id
+    @GeneratedValue(strategy = GenerationType.UUID)
+    private UUID id;
+
