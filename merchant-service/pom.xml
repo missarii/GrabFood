@@ -11,3 +11,4 @@
 
     <artifactId>merchant-service</artifactId>
 
+    <dependencies>
