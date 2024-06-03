@@ -8,3 +8,10 @@ import java.util.UUID;
 @Table(name = "menu_items")
 public class MenuItem {
 
+    @Id
+    @GeneratedValue(strategy = GenerationType.UUID)
+    private UUID id;
+
+    @Column(nullable = false)
+    private String name;
+
