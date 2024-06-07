@@ -15,3 +15,5 @@ public class MenuItem {
     @Column(nullable = false)
     private String name;
 
+    private String description;
+
