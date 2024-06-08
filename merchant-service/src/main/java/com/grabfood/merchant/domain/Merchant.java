@@ -15,3 +15,8 @@ public class Merchant {
     @Column(nullable = false)
     private String name;
 
+    private String description;
+
+    @Column(name = "owner_user_id", nullable = false)
+    private UUID ownerUserId;
+
