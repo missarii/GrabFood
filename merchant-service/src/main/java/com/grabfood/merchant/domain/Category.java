@@ -18,3 +18,5 @@ public class Category {
     @JoinColumn(name = "merchant_id", nullable = false)
     private Merchant merchant;
 
+    public Category() {}
+
