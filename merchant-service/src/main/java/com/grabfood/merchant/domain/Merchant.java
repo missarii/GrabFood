@@ -20,3 +20,8 @@ public class Merchant {
     @Column(name = "owner_user_id", nullable = false)
     private UUID ownerUserId;
 
+    private boolean isOpen;
+
+    private LocalTime openingTime;
+    private LocalTime closingTime;
+
