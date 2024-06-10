@@ -17,3 +17,8 @@ public class MenuItem {
 
     private String description;
 
+    @Column(nullable = false)
+    private BigDecimal price;
+
+    private boolean available;
+
