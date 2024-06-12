@@ -25,3 +25,5 @@ public class Merchant {
     private LocalTime openingTime;
     private LocalTime closingTime;
 
+    public Merchant() {}
+
