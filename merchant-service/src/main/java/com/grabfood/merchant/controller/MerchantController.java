@@ -24,3 +24,6 @@ public class MerchantController {
     @Autowired
     private CategoryRepository categoryRepository;
 
+    @Autowired
+    private MenuItemRepository menuItemRepository;
+
