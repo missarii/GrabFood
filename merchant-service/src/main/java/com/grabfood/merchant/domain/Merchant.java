@@ -27,3 +27,4 @@ public class Merchant {
 
     public Merchant() {}
 
+    public UUID getId() { return id; }
