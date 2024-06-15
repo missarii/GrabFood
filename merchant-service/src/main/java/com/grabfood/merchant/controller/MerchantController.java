@@ -27,3 +27,8 @@ public class MerchantController {
     @Autowired
     private MenuItemRepository menuItemRepository;
 
+    @GetMapping
+    public ResponseEntity<List<Merchant>> getActiveMerchants() {
+        return ResponseEntity.ok(merchantRepository.findByIsOpenTrue());
+    }
+
