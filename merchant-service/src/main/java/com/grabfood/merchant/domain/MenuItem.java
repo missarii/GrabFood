@@ -30,3 +30,4 @@ public class MenuItem {
         this.available = true;
     }
 
+    public UUID getId() { return id; }
