@@ -28,3 +28,13 @@ public class Merchant {
     public Merchant() {}
 
     public UUID getId() { return id; }
+    public void setId(UUID id) { this.id = id; }
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
+    public String getDescription() { return description; }
+    public void setDescription(String description) { this.description = description; }
+    public UUID getOwnerUserId() { return ownerUserId; }
+    public void setOwnerUserId(UUID ownerUserId) { this.ownerUserId = ownerUserId; }
+    public boolean isOpen() { return isOpen; }
+    public void setOpen(boolean isOpen) { this.isOpen = isOpen; }
+    public LocalTime getOpeningTime() { return openingTime; }
