@@ -32,3 +32,8 @@ public class MerchantController {
         return ResponseEntity.ok(merchantRepository.findByIsOpenTrue());
     }
 
+    @PostMapping
+    public ResponseEntity<Merchant> createMerchant(@RequestBody Merchant merchant) {
+        return ResponseEntity.ok(merchantRepository.save(merchant));
+    }
+
