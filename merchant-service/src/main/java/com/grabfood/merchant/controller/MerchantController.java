@@ -37,3 +37,8 @@ public class MerchantController {
         return ResponseEntity.ok(merchantRepository.save(merchant));
     }
 
+    @GetMapping("/{merchantId}/categories")
+    public ResponseEntity<List<Category>> getCategories(@PathVariable UUID merchantId) {
+        return ResponseEntity.ok(categoryRepository.findByMerchantId(merchantId));
+    }
+
