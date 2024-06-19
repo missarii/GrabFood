@@ -43,3 +43,12 @@ public class MerchantController {
     }
 
     @PostMapping("/{merchantId}/categories")
+    public ResponseEntity<?> addCategory(@PathVariable UUID merchantId, @RequestBody Category category) {
+        Optional<Merchant> merchantOpt = merchantRepository.findById(merchantId);
+        if (merchantOpt.isEmpty()) {
+            return ResponseEntity.notFound().build();
+        }
+        category.setMerchant(merchantOpt.get());
+        return ResponseEntity.ok(categoryRepository.save(category));
+    }
+
