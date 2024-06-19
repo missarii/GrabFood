@@ -42,3 +42,4 @@ public class MerchantController {
         return ResponseEntity.ok(categoryRepository.findByMerchantId(merchantId));
     }
 
+    @PostMapping("/{merchantId}/categories")
