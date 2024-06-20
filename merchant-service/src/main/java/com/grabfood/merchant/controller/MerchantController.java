@@ -53,3 +53,7 @@ public class MerchantController {
     }
 
     @GetMapping("/categories/{categoryId}/items")
+    public ResponseEntity<List<MenuItem>> getMenuItems(@PathVariable UUID categoryId) {
+        return ResponseEntity.ok(menuItemRepository.findByCategoryId(categoryId));
+    }
+
