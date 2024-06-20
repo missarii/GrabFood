@@ -52,3 +52,4 @@ public class MerchantController {
         return ResponseEntity.ok(categoryRepository.save(category));
     }
 
+    @GetMapping("/categories/{categoryId}/items")
