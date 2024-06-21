@@ -58,3 +58,12 @@ public class MerchantController {
     }
 
     @PostMapping("/categories/{categoryId}/items")
+    public ResponseEntity<?> addMenuItem(@PathVariable UUID categoryId, @RequestBody MenuItem item) {
+        Optional<Category> categoryOpt = categoryRepository.findById(categoryId);
+        if (categoryOpt.isEmpty()) {
+            return ResponseEntity.notFound().build();
+        }
+        item.setCategory(categoryOpt.get());
+        return ResponseEntity.ok(menuItemRepository.save(item));
+    }
+}
