@@ -6,3 +6,11 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
 
+/**
+ * Represents a Group Order session where multiple participants
+ * add items to a shared cart, after which the host locks and places the order.
+ */
+@Entity
+@Table(name = "group_orders")
+public class GroupOrder {
+
