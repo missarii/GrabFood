@@ -4,3 +4,10 @@ import jakarta.persistence.*;
 import java.util.UUID;
 
 /**
+ * Represents a single participant within a Group Order session.
+ * Each participant can add items independently until the group is locked.
+ */
+@Entity
+@Table(name = "group_order_participants")
+public class GroupOrderParticipant {
+
