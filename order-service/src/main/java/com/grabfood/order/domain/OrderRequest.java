@@ -9,3 +9,5 @@ public class OrderRequest {
     private BigDecimal foodAmount;
     private BigDecimal deliveryFee;
     
+    public OrderRequest() {}
+
