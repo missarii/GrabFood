@@ -14,3 +14,4 @@ import java.util.UUID;
 @Table(name = "group_orders")
 public class GroupOrder {
 
+    @Id
