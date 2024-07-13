@@ -11,3 +11,7 @@ import java.util.UUID;
 @Table(name = "group_order_participants")
 public class GroupOrderParticipant {
 
+    @Id
+    @GeneratedValue(strategy = GenerationType.UUID)
+    private UUID id;
+
