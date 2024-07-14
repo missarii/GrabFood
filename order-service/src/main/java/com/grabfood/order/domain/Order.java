@@ -9,3 +9,10 @@ import java.util.UUID;
 @Table(name = "orders")
 public class Order {
 
+    @Id
+    @GeneratedValue(strategy = GenerationType.UUID)
+    private UUID id;
+
+    @Column(nullable = false, unique = true)
+    private String orderNumber;
+
