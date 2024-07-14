@@ -11,3 +11,4 @@ public class OrderRequest {
     
     public OrderRequest() {}
 
+    public UUID getCustomerId() { return customerId; }
