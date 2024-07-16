@@ -12,3 +12,4 @@ import java.util.Set;
  */
 public class OrderStateMachine {
 
+    private static final Map<OrderStatus, Set<OrderStatus>> VALID_TRANSITIONS = Map.ofEntries(
