@@ -9,3 +9,13 @@ import org.springframework.transaction.annotation.Transactional;
 
 import java.util.UUID;
 
+/**
+ * Handles Group Order lifecycle:
+ * 1. Host creates a group order session.
+ * 2. Participants join by sharing a group ID.
+ * 3. Host locks the group when all are ready.
+ * 4. Host places the collective order.
+ */
+@Service
+public class GroupOrderService {
+
