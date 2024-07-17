@@ -8,3 +8,15 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.UUID;
 
+/**
+ * REST API for the Group Order feature.
+ *
+ * POST /api/v1/group-orders              → Create a group order session
+ * POST /api/v1/group-orders/{id}/join    → Join an existing session
+ * POST /api/v1/group-orders/{id}/lock    → Host locks the group (no more joins)
+ * GET  /api/v1/group-orders/{id}         → Fetch group state
+ */
+@RestController
+@RequestMapping("/api/v1/group-orders")
+public class GroupOrderController {
+
