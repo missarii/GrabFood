@@ -15,3 +15,9 @@ import java.util.UUID;
 public class GroupOrder {
 
     @Id
+    @GeneratedValue(strategy = GenerationType.UUID)
+    private UUID id;
+
+    @Column(nullable = false)
+    private UUID hostUserId;
+
