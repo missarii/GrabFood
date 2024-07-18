@@ -12,3 +12,4 @@
     <artifactId>order-service</artifactId>
 
     <dependencies>
+        <dependency>
