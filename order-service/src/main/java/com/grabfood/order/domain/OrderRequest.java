@@ -12,3 +12,11 @@ public class OrderRequest {
     public OrderRequest() {}
 
     public UUID getCustomerId() { return customerId; }
+    public void setCustomerId(UUID customerId) { this.customerId = customerId; }
+    public UUID getMerchantId() { return merchantId; }
+    public void setMerchantId(UUID merchantId) { this.merchantId = merchantId; }
+    public BigDecimal getFoodAmount() { return foodAmount; }
+    public void setFoodAmount(BigDecimal foodAmount) { this.foodAmount = foodAmount; }
+    public BigDecimal getDeliveryFee() { return deliveryFee; }
+    public void setDeliveryFee(BigDecimal deliveryFee) { this.deliveryFee = deliveryFee; }
+}
