@@ -16,3 +16,6 @@ public class Order {
     @Column(nullable = false, unique = true)
     private String orderNumber;
 
+    @Column(nullable = false)
+    private UUID customerId;
+
