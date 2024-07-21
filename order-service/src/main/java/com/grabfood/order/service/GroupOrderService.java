@@ -19,3 +19,4 @@ import java.util.UUID;
 @Service
 public class GroupOrderService {
 
+    @PersistenceContext
