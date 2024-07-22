@@ -20,3 +20,4 @@ import java.util.UUID;
 @RequestMapping("/api/v1/group-orders")
 public class GroupOrderController {
 
+    @Autowired
