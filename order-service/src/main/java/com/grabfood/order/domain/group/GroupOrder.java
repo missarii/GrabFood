@@ -21,3 +21,6 @@ public class GroupOrder {
     @Column(nullable = false)
     private UUID hostUserId;
 
+    @Column(nullable = false)
+    private UUID merchantId;
+
