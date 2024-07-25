@@ -15,3 +15,16 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 
 /**
  * Implements the Order Saga Orchestrator pattern.
+ *
+ * This service listens for events from Payment and Delivery services
+ * and drives the order through its state machine accordingly.
+ * If any step fails, it triggers compensating transactions (refunds, cancellations).
+ *
+ * Flow:
+ *   order.created -> Payment Service processes payment
+ *   order.paid    -> Order advances to PAID, Delivery Service assigns driver
+ *   order.payment.failed -> Order CANCELLED + compensating action triggered
+ */
+@Service
+public class OrderSagaOrchestrator {
+
