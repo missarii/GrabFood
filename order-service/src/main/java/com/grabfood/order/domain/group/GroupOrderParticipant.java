@@ -21,3 +21,6 @@ public class GroupOrderParticipant {
     @Column(nullable = false)
     private String displayName;
 
+    @Enumerated(EnumType.STRING)
+    private ParticipantStatus status;
+
