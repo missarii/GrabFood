@@ -19,3 +19,6 @@ public class Order {
     @Column(nullable = false)
     private UUID customerId;
 
+    @Column(nullable = false)
+    private UUID merchantId;
+
