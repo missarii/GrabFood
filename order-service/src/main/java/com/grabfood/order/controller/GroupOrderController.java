@@ -21,3 +21,5 @@ import java.util.UUID;
 public class GroupOrderController {
 
     @Autowired
+    private GroupOrderService groupOrderService;
+
