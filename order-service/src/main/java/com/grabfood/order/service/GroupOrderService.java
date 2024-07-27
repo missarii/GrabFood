@@ -20,3 +20,5 @@ import java.util.UUID;
 public class GroupOrderService {
 
     @PersistenceContext
+    private EntityManager em;
+
