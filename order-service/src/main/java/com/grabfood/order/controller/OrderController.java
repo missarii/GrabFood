@@ -18,3 +18,6 @@ public class OrderController {
     @Autowired
     private OrderRepository orderRepository;
 
+    @Autowired
+    private KafkaTemplate<String, Object> kafkaTemplate;
+
