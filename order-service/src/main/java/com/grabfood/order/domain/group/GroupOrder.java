@@ -24,3 +24,6 @@ public class GroupOrder {
     @Column(nullable = false)
     private UUID merchantId;
 
+    @Enumerated(EnumType.STRING)
+    private GroupOrderStatus status;
+
