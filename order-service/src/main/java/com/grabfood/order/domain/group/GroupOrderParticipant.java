@@ -24,3 +24,7 @@ public class GroupOrderParticipant {
     @Enumerated(EnumType.STRING)
     private ParticipantStatus status;
 
+    public enum ParticipantStatus {
+        INVITED, JOINED, ITEMS_ADDED, READY
+    }
+
