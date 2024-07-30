@@ -27,3 +27,4 @@ public class OrderStateMachine {
         Map.entry(OrderStatus.CANCELLED,         Set.of())
     );
 
+    /**
