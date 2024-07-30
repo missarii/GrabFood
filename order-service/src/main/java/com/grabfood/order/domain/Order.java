@@ -22,3 +22,6 @@ public class Order {
     @Column(nullable = false)
     private UUID merchantId;
 
+    @Enumerated(EnumType.STRING)
+    private OrderStatus status;
+
