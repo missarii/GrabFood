@@ -23,3 +23,16 @@ public class GroupOrderController {
     @Autowired
     private GroupOrderService groupOrderService;
 
+    @PostMapping
+    public ResponseEntity<?> createGroup(
+            @RequestParam UUID hostUserId,
+            @RequestParam UUID merchantId,
+            @RequestParam String hostDisplayName) {
+        try {
+            GroupOrder group = groupOrderService.createGroupOrder(hostUserId, merchantId, hostDisplayName);
+            return ResponseEntity.ok(group);
+        } catch (Exception e) {
+            return ResponseEntity.badRequest().body(e.getMessage());
+        }
+    }
+
