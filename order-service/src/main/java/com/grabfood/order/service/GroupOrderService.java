@@ -22,3 +22,9 @@ public class GroupOrderService {
     @PersistenceContext
     private EntityManager em;
 
+    @Transactional
+    public GroupOrder createGroupOrder(UUID hostUserId, UUID merchantId, String hostDisplayName) {
+        GroupOrder group = new GroupOrder();
+        group.setHostUserId(hostUserId);
+        group.setMerchantId(merchantId);
+
