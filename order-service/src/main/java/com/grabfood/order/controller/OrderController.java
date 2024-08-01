@@ -21,3 +21,12 @@ public class OrderController {
     @Autowired
     private KafkaTemplate<String, Object> kafkaTemplate;
 
+    @PostMapping
+    public ResponseEntity<Order> createOrder(@RequestBody OrderRequest request) {
+        Order order = new Order();
+        order.setOrderNumber("ORD-" + UUID.randomUUID().toString().substring(0, 8).toUpperCase());
+        order.setCustomerId(request.getCustomerId());
+        order.setMerchantId(request.getMerchantId());
+        order.setFoodAmount(request.getFoodAmount());
+        order.setDeliveryFee(request.getDeliveryFee());
+        
