@@ -27,3 +27,9 @@ public class GroupOrder {
     @Enumerated(EnumType.STRING)
     private GroupOrderStatus status;
 
+    @Column(nullable = false)
+    private LocalDateTime expiresAt;
+
+    private LocalDateTime createdAt;
+    private LocalDateTime updatedAt;
+
