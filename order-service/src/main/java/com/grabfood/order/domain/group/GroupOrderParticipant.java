@@ -28,3 +28,7 @@ public class GroupOrderParticipant {
         INVITED, JOINED, ITEMS_ADDED, READY
     }
 
+    public GroupOrderParticipant() {
+        this.status = ParticipantStatus.JOINED;
+    }
+
