@@ -29,3 +29,8 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 public class OrderSagaOrchestrator {
 
     @Autowired
+    private OrderRepository orderRepository;
+
+    @Autowired
+    private KafkaTemplate<String, Object> kafkaTemplate;
+
