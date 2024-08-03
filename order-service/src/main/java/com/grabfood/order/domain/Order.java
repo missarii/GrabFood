@@ -25,3 +25,10 @@ public class Order {
     @Enumerated(EnumType.STRING)
     private OrderStatus status;
 
+    private BigDecimal foodAmount;
+    private BigDecimal deliveryFee;
+    private BigDecimal totalAmount;
+
+    private LocalDateTime createdAt;
+    private LocalDateTime updatedAt;
+
