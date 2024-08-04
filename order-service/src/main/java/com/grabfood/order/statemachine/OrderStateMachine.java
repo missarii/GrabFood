@@ -28,3 +28,4 @@ public class OrderStateMachine {
     );
 
     /**
+     * Returns true if transitioning from currentStatus to newStatus is allowed.
