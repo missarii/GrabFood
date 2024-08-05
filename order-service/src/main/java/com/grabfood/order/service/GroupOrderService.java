@@ -28,3 +28,9 @@ public class GroupOrderService {
         group.setHostUserId(hostUserId);
         group.setMerchantId(merchantId);
 
+        GroupOrderParticipant host = new GroupOrderParticipant();
+        host.setUserId(hostUserId);
+        host.setDisplayName(hostDisplayName);
+        host.setStatus(GroupOrderParticipant.ParticipantStatus.JOINED);
+        group.getParticipants().add(host);
+
