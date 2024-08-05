@@ -36,3 +36,4 @@ public class GroupOrderController {
         }
     }
 
+    @PostMapping("/{groupOrderId}/join")
