@@ -33,3 +33,7 @@ public class GroupOrder {
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;
 
+    @OneToMany(cascade = CascadeType.ALL, fetch = FetchType.EAGER)
+    @JoinColumn(name = "group_order_id")
+    private List<GroupOrderParticipant> participants = new ArrayList<>();
+
