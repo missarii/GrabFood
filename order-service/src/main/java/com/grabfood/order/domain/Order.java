@@ -32,3 +32,8 @@ public class Order {
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;
 
+    public enum OrderStatus {
+        CREATED, PAYMENT_PENDING, PAID, MERCHANT_ACCEPTED, PREPARING,
+        READY_FOR_PICKUP, DRIVER_ASSIGNED, PICKED_UP, IN_TRANSIT, DELIVERED, COMPLETED, CANCELLED
+    }
+
