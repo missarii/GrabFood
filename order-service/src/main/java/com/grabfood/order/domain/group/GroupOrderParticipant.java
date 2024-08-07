@@ -32,3 +32,4 @@ public class GroupOrderParticipant {
         this.status = ParticipantStatus.JOINED;
     }
 
+    public UUID getId() { return id; }
