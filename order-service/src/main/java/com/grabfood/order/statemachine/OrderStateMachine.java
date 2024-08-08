@@ -29,3 +29,9 @@ public class OrderStateMachine {
 
     /**
      * Returns true if transitioning from currentStatus to newStatus is allowed.
+     */
+    public static boolean canTransition(OrderStatus currentStatus, OrderStatus newStatus) {
+        Set<OrderStatus> allowed = VALID_TRANSITIONS.getOrDefault(currentStatus, Set.of());
+        return allowed.contains(newStatus);
+    }
+
