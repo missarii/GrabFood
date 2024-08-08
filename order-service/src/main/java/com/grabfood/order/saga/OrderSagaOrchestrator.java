@@ -34,3 +34,6 @@ public class OrderSagaOrchestrator {
     @Autowired
     private KafkaTemplate<String, Object> kafkaTemplate;
 
+    @Autowired
+    private ObjectMapper objectMapper;
+
