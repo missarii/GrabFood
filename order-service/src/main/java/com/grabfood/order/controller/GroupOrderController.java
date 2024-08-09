@@ -37,3 +37,4 @@ public class GroupOrderController {
     }
 
     @PostMapping("/{groupOrderId}/join")
+    public ResponseEntity<?> joinGroup(
