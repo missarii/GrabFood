@@ -34,3 +34,7 @@ public class GroupOrderService {
         host.setStatus(GroupOrderParticipant.ParticipantStatus.JOINED);
         group.getParticipants().add(host);
 
+        em.persist(group);
+        return group;
+    }
+
