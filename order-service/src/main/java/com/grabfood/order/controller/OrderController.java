@@ -31,3 +31,6 @@ public class OrderController {
         order.setDeliveryFee(request.getDeliveryFee());
         
         if (request.getFoodAmount() != null && request.getDeliveryFee() != null) {
+            order.setTotalAmount(request.getFoodAmount().add(request.getDeliveryFee()));
+        }
+
