@@ -37,3 +37,7 @@ public class GroupOrder {
     @JoinColumn(name = "group_order_id")
     private List<GroupOrderParticipant> participants = new ArrayList<>();
 
+    public enum GroupOrderStatus {
+        OPEN, LOCKED, ORDERED, CANCELLED
+    }
+
