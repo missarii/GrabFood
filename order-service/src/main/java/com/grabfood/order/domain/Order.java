@@ -37,3 +37,4 @@ public class Order {
         READY_FOR_PICKUP, DRIVER_ASSIGNED, PICKED_UP, IN_TRANSIT, DELIVERED, COMPLETED, CANCELLED
     }
 
+    public Order() {
