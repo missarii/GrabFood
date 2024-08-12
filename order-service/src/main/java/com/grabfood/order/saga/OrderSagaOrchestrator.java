@@ -37,3 +37,9 @@ public class OrderSagaOrchestrator {
     @Autowired
     private ObjectMapper objectMapper;
 
+    @KafkaListener(topics = "order.paid", groupId = "order-saga-group")
+    public void handlePaymentSuccess(String message) {
+        try {
+            JsonNode node = objectMapper.readTree(message);
+            UUID orderId = UUID.fromString(node.path("orderId").asText());
+
