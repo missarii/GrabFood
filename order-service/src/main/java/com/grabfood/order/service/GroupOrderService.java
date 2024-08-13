@@ -38,3 +38,9 @@ public class GroupOrderService {
         return group;
     }
 
+    @Transactional
+    public GroupOrder joinGroup(UUID groupOrderId, UUID userId, String displayName) {
+        GroupOrder group = em.find(GroupOrder.class, groupOrderId);
+        if (group == null) throw new IllegalArgumentException("Group not found: " + groupOrderId);
+        if (!group.canJoin()) throw new IllegalStateException("Group is closed or expired");
+
