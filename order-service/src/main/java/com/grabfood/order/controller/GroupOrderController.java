@@ -38,3 +38,14 @@ public class GroupOrderController {
 
     @PostMapping("/{groupOrderId}/join")
     public ResponseEntity<?> joinGroup(
+            @PathVariable UUID groupOrderId,
+            @RequestParam UUID userId,
+            @RequestParam String displayName) {
+        try {
+            GroupOrder group = groupOrderService.joinGroup(groupOrderId, userId, displayName);
+            return ResponseEntity.ok(group);
+        } catch (Exception e) {
+            return ResponseEntity.badRequest().body(e.getMessage());
+        }
+    }
+
