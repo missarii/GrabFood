@@ -34,3 +34,8 @@ public class OrderController {
             order.setTotalAmount(request.getFoodAmount().add(request.getDeliveryFee()));
         }
 
+        Order savedOrder = orderRepository.save(order);
+        
+        // Publish event to Kafka
+        kafkaTemplate.send("order.created", savedOrder.getId().toString(), savedOrder);
+
