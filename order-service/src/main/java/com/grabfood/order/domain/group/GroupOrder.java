@@ -41,3 +41,10 @@ public class GroupOrder {
         OPEN, LOCKED, ORDERED, CANCELLED
     }
 
+    public GroupOrder() {
+        this.status = GroupOrderStatus.OPEN;
+        this.createdAt = LocalDateTime.now();
+        this.updatedAt = LocalDateTime.now();
+        this.expiresAt = LocalDateTime.now().plusHours(1); // Default: 1 hour to collect orders
+    }
+
