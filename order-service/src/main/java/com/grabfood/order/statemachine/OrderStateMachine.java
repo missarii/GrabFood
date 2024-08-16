@@ -36,3 +36,4 @@ public class OrderStateMachine {
     }
 
     /**
+     * Validates and performs a transition, throwing if invalid.
