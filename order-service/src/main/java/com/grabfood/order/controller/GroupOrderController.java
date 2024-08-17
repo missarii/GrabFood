@@ -49,3 +49,4 @@ public class GroupOrderController {
         }
     }
 
+    @PostMapping("/{groupOrderId}/lock")
