@@ -44,3 +44,9 @@ public class GroupOrderService {
         if (group == null) throw new IllegalArgumentException("Group not found: " + groupOrderId);
         if (!group.canJoin()) throw new IllegalStateException("Group is closed or expired");
 
+        GroupOrderParticipant participant = new GroupOrderParticipant();
+        participant.setUserId(userId);
+        participant.setDisplayName(displayName);
+        participant.setStatus(GroupOrderParticipant.ParticipantStatus.JOINED);
+        group.getParticipants().add(participant);
+
