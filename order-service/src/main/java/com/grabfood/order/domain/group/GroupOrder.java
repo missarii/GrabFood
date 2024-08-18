@@ -48,3 +48,4 @@ public class GroupOrder {
         this.expiresAt = LocalDateTime.now().plusHours(1); // Default: 1 hour to collect orders
     }
 
+    public boolean isExpired() {
