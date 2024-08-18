@@ -39,3 +39,6 @@ public class OrderController {
         // Publish event to Kafka
         kafkaTemplate.send("order.created", savedOrder.getId().toString(), savedOrder);
 
+        return ResponseEntity.ok(savedOrder);
+    }
+
