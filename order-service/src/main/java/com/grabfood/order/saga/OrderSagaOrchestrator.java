@@ -46,3 +46,9 @@ public class OrderSagaOrchestrator {
             Optional<Order> orderOpt = orderRepository.findById(orderId);
             if (orderOpt.isEmpty()) return;
 
+            Order order = orderOpt.get();
+            // Advance state: PAYMENT_PENDING -> PAID
+            if (Order.OrderStatus.PAYMENT_PENDING == order.getStatus()) {
+                OrderStateMachine.transition(order, Order.OrderStatus.PAID);
+                orderRepository.save(order);
+
