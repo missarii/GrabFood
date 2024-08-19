@@ -43,3 +43,4 @@ public class Order {
         this.status = OrderStatus.CREATED;
     }
 
+    // Getters and Setters
