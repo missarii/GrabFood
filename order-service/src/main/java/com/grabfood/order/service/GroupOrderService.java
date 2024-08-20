@@ -50,3 +50,6 @@ public class GroupOrderService {
         participant.setStatus(GroupOrderParticipant.ParticipantStatus.JOINED);
         group.getParticipants().add(participant);
 
+        return group;
+    }
+
