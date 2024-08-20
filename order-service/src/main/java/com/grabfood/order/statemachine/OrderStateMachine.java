@@ -37,3 +37,11 @@ public class OrderStateMachine {
 
     /**
      * Validates and performs a transition, throwing if invalid.
+     */
+    public static void transition(com.grabfood.order.domain.Order order, OrderStatus newStatus) {
+        if (!canTransition(order.getStatus(), newStatus)) {
+            throw new IllegalStateException(
+                String.format("Invalid order transition: %s -> %s for order %s",
+                    order.getStatus(), newStatus, order.getOrderNumber())
+            );
+        }
