@@ -50,3 +50,4 @@ public class GroupOrderController {
     }
 
     @PostMapping("/{groupOrderId}/lock")
+    public ResponseEntity<?> lockGroup(
