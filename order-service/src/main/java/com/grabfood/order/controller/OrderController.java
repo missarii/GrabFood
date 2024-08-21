@@ -42,3 +42,10 @@ public class OrderController {
         return ResponseEntity.ok(savedOrder);
     }
 
+    @GetMapping("/{id}")
+    public ResponseEntity<Order> getOrder(@PathVariable UUID id) {
+        return orderRepository.findById(id)
+                .map(ResponseEntity::ok)
+                .orElse(ResponseEntity.notFound().build());
+    }
+
