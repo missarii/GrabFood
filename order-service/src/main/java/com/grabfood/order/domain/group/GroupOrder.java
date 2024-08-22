@@ -49,3 +49,10 @@ public class GroupOrder {
     }
 
     public boolean isExpired() {
+        return LocalDateTime.now().isAfter(expiresAt);
+    }
+
+    public boolean canJoin() {
+        return status == GroupOrderStatus.OPEN && !isExpired();
+    }
+
