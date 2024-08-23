@@ -45,3 +45,7 @@ public class OrderStateMachine {
                     order.getStatus(), newStatus, order.getOrderNumber())
             );
         }
+        order.setStatus(newStatus);
+        order.setUpdatedAt(java.time.LocalDateTime.now());
+    }
+}
