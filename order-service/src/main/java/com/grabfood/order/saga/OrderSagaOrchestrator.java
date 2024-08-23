@@ -52,3 +52,8 @@ public class OrderSagaOrchestrator {
                 OrderStateMachine.transition(order, Order.OrderStatus.PAID);
                 orderRepository.save(order);
 
+                // Notify downstream: merchant gets notified via notification-service
+                kafkaTemplate.send("order.status.changed",
+                    orderId.toString(),
+                    buildStatusEvent(orderId, Order.OrderStatus.PAID));
+
