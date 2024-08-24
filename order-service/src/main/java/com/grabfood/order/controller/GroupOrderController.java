@@ -51,3 +51,13 @@ public class GroupOrderController {
 
     @PostMapping("/{groupOrderId}/lock")
     public ResponseEntity<?> lockGroup(
+            @PathVariable UUID groupOrderId,
+            @RequestParam UUID requestingUserId) {
+        try {
+            GroupOrder group = groupOrderService.lockGroup(groupOrderId, requestingUserId);
+            return ResponseEntity.ok(group);
+        } catch (Exception e) {
+            return ResponseEntity.badRequest().body(e.getMessage());
+        }
+    }
+
