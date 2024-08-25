@@ -49,3 +49,4 @@ public class OrderController {
                 .orElse(ResponseEntity.notFound().build());
     }
 
+    @GetMapping("/customer/{customerId}")
