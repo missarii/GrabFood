@@ -56,3 +56,4 @@ public class GroupOrder {
         return status == GroupOrderStatus.OPEN && !isExpired();
     }
 
+    // Getters & Setters
