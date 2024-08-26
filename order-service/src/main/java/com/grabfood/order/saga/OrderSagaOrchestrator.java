@@ -57,3 +57,10 @@ public class OrderSagaOrchestrator {
                     orderId.toString(),
                     buildStatusEvent(orderId, Order.OrderStatus.PAID));
 
+                System.out.println("[SAGA] Order " + orderId + " advanced to PAID");
+            }
+        } catch (Exception e) {
+            System.err.println("[SAGA] Error in handlePaymentSuccess: " + e.getMessage());
+        }
+    }
+
