@@ -54,3 +54,13 @@ public class GroupOrderService {
     }
 
     @Transactional
+    public GroupOrder lockGroup(UUID groupOrderId, UUID requestingUserId) {
+        GroupOrder group = em.find(GroupOrder.class, groupOrderId);
+        if (group == null) throw new IllegalArgumentException("Group not found");
+        if (!group.getHostUserId().equals(requestingUserId)) {
+            throw new IllegalStateException("Only the host can lock the group order");
+        }
+        group.setStatus(GroupOrder.GroupOrderStatus.LOCKED);
+        return group;
+    }
+
