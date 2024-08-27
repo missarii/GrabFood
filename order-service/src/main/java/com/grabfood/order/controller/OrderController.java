@@ -50,3 +50,7 @@ public class OrderController {
     }
 
     @GetMapping("/customer/{customerId}")
+    public ResponseEntity<List<Order>> getCustomerOrders(@PathVariable UUID customerId) {
+        return ResponseEntity.ok(orderRepository.findByCustomerId(customerId));
+    }
+}
