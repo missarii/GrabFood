@@ -57,3 +57,4 @@ public class GroupOrder {
     }
 
     // Getters & Setters
+    public UUID getId() { return id; }
