@@ -62,3 +62,4 @@ public class GroupOrderController {
     }
 
     @GetMapping("/{groupOrderId}")
+    public ResponseEntity<?> getGroup(@PathVariable UUID groupOrderId) {
