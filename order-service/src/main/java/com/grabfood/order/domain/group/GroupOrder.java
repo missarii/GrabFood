@@ -58,3 +58,13 @@ public class GroupOrder {
 
     // Getters & Setters
     public UUID getId() { return id; }
+    public void setId(UUID id) { this.id = id; }
+    public UUID getHostUserId() { return hostUserId; }
+    public void setHostUserId(UUID hostUserId) { this.hostUserId = hostUserId; }
+    public UUID getMerchantId() { return merchantId; }
+    public void setMerchantId(UUID merchantId) { this.merchantId = merchantId; }
+    public GroupOrderStatus getStatus() { return status; }
+    public void setStatus(GroupOrderStatus status) { this.status = status; this.updatedAt = LocalDateTime.now(); }
+    public LocalDateTime getExpiresAt() { return expiresAt; }
+    public void setExpiresAt(LocalDateTime expiresAt) { this.expiresAt = expiresAt; }
+    public LocalDateTime getCreatedAt() { return createdAt; }
