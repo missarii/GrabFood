@@ -65,3 +65,8 @@ public class OrderSagaOrchestrator {
     }
 
     @KafkaListener(topics = "order.payment.failed", groupId = "order-saga-group")
+    public void handlePaymentFailure(String message) {
+        try {
+            JsonNode node = objectMapper.readTree(message);
+            UUID orderId = UUID.fromString(node.path("orderId").asText());
+
