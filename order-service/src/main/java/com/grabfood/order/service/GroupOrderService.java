@@ -65,3 +65,8 @@ public class GroupOrderService {
     }
 
     public GroupOrder findById(UUID id) {
+        GroupOrder group = em.find(GroupOrder.class, id);
+        if (group == null) throw new IllegalArgumentException("Group not found: " + id);
+        return group;
+    }
+}
