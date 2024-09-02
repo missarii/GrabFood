@@ -63,3 +63,10 @@ public class GroupOrderController {
 
     @GetMapping("/{groupOrderId}")
     public ResponseEntity<?> getGroup(@PathVariable UUID groupOrderId) {
+        try {
+            return ResponseEntity.ok(groupOrderService.findById(groupOrderId));
+        } catch (Exception e) {
+            return ResponseEntity.notFound().build();
+        }
+    }
+}
