@@ -70,3 +70,6 @@ public class OrderSagaOrchestrator {
             JsonNode node = objectMapper.readTree(message);
             UUID orderId = UUID.fromString(node.path("orderId").asText());
 
+            Optional<Order> orderOpt = orderRepository.findById(orderId);
+            if (orderOpt.isEmpty()) return;
+
