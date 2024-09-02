@@ -68,3 +68,7 @@ public class GroupOrder {
     public LocalDateTime getExpiresAt() { return expiresAt; }
     public void setExpiresAt(LocalDateTime expiresAt) { this.expiresAt = expiresAt; }
     public LocalDateTime getCreatedAt() { return createdAt; }
+    public LocalDateTime getUpdatedAt() { return updatedAt; }
+    public List<GroupOrderParticipant> getParticipants() { return participants; }
+    public void setParticipants(List<GroupOrderParticipant> participants) { this.participants = participants; }
+}
