@@ -73,3 +73,8 @@ public class OrderSagaOrchestrator {
             Optional<Order> orderOpt = orderRepository.findById(orderId);
             if (orderOpt.isEmpty()) return;
 
+            Order order = orderOpt.get();
+            // Compensating transaction: cancel the order
+            OrderStateMachine.transition(order, Order.OrderStatus.CANCELLED);
+            orderRepository.save(order);
+
