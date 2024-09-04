@@ -78,3 +78,7 @@ public class OrderSagaOrchestrator {
             OrderStateMachine.transition(order, Order.OrderStatus.CANCELLED);
             orderRepository.save(order);
 
+            kafkaTemplate.send("order.status.changed",
+                orderId.toString(),
+                buildStatusEvent(orderId, Order.OrderStatus.CANCELLED));
+
