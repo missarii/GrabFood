@@ -82,3 +82,9 @@ public class OrderSagaOrchestrator {
                 orderId.toString(),
                 buildStatusEvent(orderId, Order.OrderStatus.CANCELLED));
 
+            System.out.println("[SAGA] COMPENSATING: Order " + orderId + " CANCELLED due to payment failure.");
+        } catch (Exception e) {
+            System.err.println("[SAGA] Error in handlePaymentFailure: " + e.getMessage());
+        }
+    }
+
