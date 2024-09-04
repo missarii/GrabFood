@@ -88,3 +88,7 @@ public class OrderSagaOrchestrator {
         }
     }
 
+    private String buildStatusEvent(UUID orderId, Order.OrderStatus status) {
+        return String.format("{\"orderId\":\"%s\",\"status\":\"%s\"}", orderId, status);
+    }
+}
