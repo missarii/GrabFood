@@ -12,3 +12,6 @@ import java.time.LocalDateTime;
 @Table(name = "idempotency_records")
 public class IdempotencyRecord {
 
+    @Id
+    private String idempotencyKey;
+
