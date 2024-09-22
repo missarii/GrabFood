@@ -12,3 +12,4 @@
     <artifactId>payment-service</artifactId>
 
     <dependencies>
+        <dependency>
