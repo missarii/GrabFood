@@ -16,3 +16,6 @@ public class Payment {
     @Column(nullable = false)
     private UUID orderId;
 
+    @Column(nullable = false)
+    private UUID customerId;
+
