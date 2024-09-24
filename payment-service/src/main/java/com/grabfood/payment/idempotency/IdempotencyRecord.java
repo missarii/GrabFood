@@ -15,3 +15,6 @@ public class IdempotencyRecord {
     @Id
     private String idempotencyKey;
 
+    @Column(nullable = false)
+    private String requestPath;
+
