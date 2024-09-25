@@ -14,3 +14,9 @@ import java.util.UUID;
 @RequestMapping("/api/v1/payments")
 public class PaymentController {
 
+    @Autowired
+    private PaymentRepository paymentRepository;
+
+    @Autowired
+    private KafkaTemplate<String, Object> kafkaTemplate;
+
