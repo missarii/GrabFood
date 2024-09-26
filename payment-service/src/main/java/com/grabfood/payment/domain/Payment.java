@@ -19,3 +19,9 @@ public class Payment {
     @Column(nullable = false)
     private UUID customerId;
 
+    @Column(nullable = false)
+    private BigDecimal amount;
+
+    @Enumerated(EnumType.STRING)
+    private PaymentStatus status;
+
