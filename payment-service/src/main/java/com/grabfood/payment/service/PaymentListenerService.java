@@ -18,3 +18,6 @@ public class PaymentListenerService {
     @Autowired
     private PaymentRepository paymentRepository;
 
+    @Autowired
+    private ObjectMapper objectMapper;
+
