@@ -18,3 +18,6 @@ public class IdempotencyRecord {
     @Column(nullable = false)
     private String requestPath;
 
+    @Lob
+    private String responseBody;
+
