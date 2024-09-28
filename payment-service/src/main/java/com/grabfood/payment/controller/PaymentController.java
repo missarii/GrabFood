@@ -20,3 +20,4 @@ public class PaymentController {
     @Autowired
     private KafkaTemplate<String, Object> kafkaTemplate;
 
+    @PostMapping("/{orderId}/confirm")
