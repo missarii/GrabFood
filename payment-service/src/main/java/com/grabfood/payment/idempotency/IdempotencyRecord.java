@@ -21,3 +21,8 @@ public class IdempotencyRecord {
     @Lob
     private String responseBody;
 
+    private int httpStatusCode;
+
+    @Column(nullable = false)
+    private LocalDateTime createdAt;
+
