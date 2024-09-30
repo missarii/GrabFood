@@ -21,3 +21,11 @@ public class PaymentListenerService {
     @Autowired
     private ObjectMapper objectMapper;
 
+    @KafkaListener(topics = "order.created", groupId = "payment-service-group")
+    public void handleOrderCreated(String message) {
+        try {
+            JsonNode orderNode = objectMapper.readTree(message);
+            UUID orderId = UUID.fromString(orderNode.get("id").asText());
+            UUID customerId = UUID.fromString(orderNode.get("customerId").asText());
+            BigDecimal amount = new BigDecimal(orderNode.get("totalAmount").asText());
+
