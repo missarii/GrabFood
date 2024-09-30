@@ -21,3 +21,9 @@ public class PaymentController {
     private KafkaTemplate<String, Object> kafkaTemplate;
 
     @PostMapping("/{orderId}/confirm")
+    public ResponseEntity<?> confirmPayment(@PathVariable UUID orderId) {
+        Optional<Payment> paymentOpt = paymentRepository.findByOrderId(orderId);
+        if (paymentOpt.isEmpty()) {
+            return ResponseEntity.notFound().build();
+        }
+
