@@ -28,3 +28,8 @@ public class Payment {
     @Enumerated(EnumType.STRING)
     private PaymentMethod method;
 
+    private String transactionId;
+
+    private LocalDateTime createdAt;
+    private LocalDateTime updatedAt;
+
