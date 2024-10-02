@@ -26,3 +26,5 @@ public class IdempotencyRecord {
     @Column(nullable = false)
     private LocalDateTime createdAt;
 
+    public IdempotencyRecord() {}
+
