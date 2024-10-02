@@ -29,3 +29,4 @@ public class PaymentListenerService {
             UUID customerId = UUID.fromString(orderNode.get("customerId").asText());
             BigDecimal amount = new BigDecimal(orderNode.get("totalAmount").asText());
 
+            Optional<Payment> existing = paymentRepository.findByOrderId(orderId);
