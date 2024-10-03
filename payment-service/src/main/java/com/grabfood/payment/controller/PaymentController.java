@@ -27,3 +27,8 @@ public class PaymentController {
             return ResponseEntity.notFound().build();
         }
 
+        Payment payment = paymentOpt.get();
+        if (payment.getStatus() == Payment.PaymentStatus.SUCCESS) {
+            return ResponseEntity.badRequest().body("Payment already confirmed");
+        }
+
