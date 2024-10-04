@@ -28,3 +28,11 @@ public class IdempotencyRecord {
 
     public IdempotencyRecord() {}
 
+    public IdempotencyRecord(String key, String path, String response, int status) {
+        this.idempotencyKey = key;
+        this.requestPath = path;
+        this.responseBody = response;
+        this.httpStatusCode = status;
+        this.createdAt = LocalDateTime.now();
+    }
+
