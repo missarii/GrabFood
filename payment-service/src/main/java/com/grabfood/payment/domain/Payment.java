@@ -33,3 +33,7 @@ public class Payment {
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;
 
+    public enum PaymentStatus {
+        PENDING, SUCCESS, FAILED, REFUNDED
+    }
+
