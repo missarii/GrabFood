@@ -30,3 +30,4 @@ public class PaymentListenerService {
             BigDecimal amount = new BigDecimal(orderNode.get("totalAmount").asText());
 
             Optional<Payment> existing = paymentRepository.findByOrderId(orderId);
+            if (existing.isEmpty()) {
