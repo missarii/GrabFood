@@ -32,3 +32,7 @@ public class PaymentController {
             return ResponseEntity.badRequest().body("Payment already confirmed");
         }
 
+        // Mocking Stripe/Adyen processing
+        payment.setStatus(Payment.PaymentStatus.SUCCESS);
+        payment.setTransactionId("TXN-" + UUID.randomUUID().toString().substring(0, 8).toUpperCase());
+        
