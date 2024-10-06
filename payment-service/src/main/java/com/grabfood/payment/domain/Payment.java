@@ -37,3 +37,7 @@ public class Payment {
         PENDING, SUCCESS, FAILED, REFUNDED
     }
 
+    public enum PaymentMethod {
+        WALLET, CREDIT_CARD, COD
+    }
+
