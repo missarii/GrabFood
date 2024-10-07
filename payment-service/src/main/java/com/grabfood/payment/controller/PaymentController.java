@@ -36,3 +36,8 @@ public class PaymentController {
         payment.setStatus(Payment.PaymentStatus.SUCCESS);
         payment.setTransactionId("TXN-" + UUID.randomUUID().toString().substring(0, 8).toUpperCase());
         
+        Payment savedPayment = paymentRepository.save(payment);
+        
+        // Publish event to Kafka for Order Service and Delivery Service
+        kafkaTemplate.send("order.paid", orderId.toString(), savedPayment);
+
