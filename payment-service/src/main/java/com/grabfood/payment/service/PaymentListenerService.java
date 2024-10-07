@@ -31,3 +31,11 @@ public class PaymentListenerService {
 
             Optional<Payment> existing = paymentRepository.findByOrderId(orderId);
             if (existing.isEmpty()) {
+                Payment payment = new Payment();
+                payment.setOrderId(orderId);
+                payment.setCustomerId(customerId);
+                payment.setAmount(amount);
+                payment.setMethod(Payment.PaymentMethod.WALLET); // Defaulting to Wallet for mock
+                payment.setStatus(Payment.PaymentStatus.PENDING);
+                paymentRepository.save(payment);
+                
