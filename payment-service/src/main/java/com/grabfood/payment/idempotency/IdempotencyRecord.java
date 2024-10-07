@@ -36,3 +36,4 @@ public class IdempotencyRecord {
         this.createdAt = LocalDateTime.now();
     }
 
+    public String getIdempotencyKey() { return idempotencyKey; }
