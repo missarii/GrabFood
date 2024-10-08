@@ -41,3 +41,9 @@ public class Payment {
         WALLET, CREDIT_CARD, COD
     }
 
+    public Payment() {
+        this.createdAt = LocalDateTime.now();
+        this.updatedAt = LocalDateTime.now();
+        this.status = PaymentStatus.PENDING;
+    }
+
