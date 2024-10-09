@@ -37,3 +37,4 @@ public class IdempotencyRecord {
     }
 
     public String getIdempotencyKey() { return idempotencyKey; }
+    public void setIdempotencyKey(String idempotencyKey) { this.idempotencyKey = idempotencyKey; }
