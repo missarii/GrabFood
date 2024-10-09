@@ -41,3 +41,6 @@ public class PaymentController {
         // Publish event to Kafka for Order Service and Delivery Service
         kafkaTemplate.send("order.paid", orderId.toString(), savedPayment);
 
+        return ResponseEntity.ok(savedPayment);
+    }
+}
