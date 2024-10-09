@@ -39,3 +39,4 @@ public class PaymentListenerService {
                 payment.setStatus(Payment.PaymentStatus.PENDING);
                 paymentRepository.save(payment);
                 
+                System.out.println("Created Pending Payment for Order: " + orderId);
