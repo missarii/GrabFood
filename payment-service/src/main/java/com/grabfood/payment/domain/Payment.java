@@ -47,3 +47,4 @@ public class Payment {
         this.status = PaymentStatus.PENDING;
     }
 
+    // Getters and Setters
