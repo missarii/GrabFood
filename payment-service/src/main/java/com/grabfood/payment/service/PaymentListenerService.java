@@ -40,3 +40,9 @@ public class PaymentListenerService {
                 paymentRepository.save(payment);
                 
                 System.out.println("Created Pending Payment for Order: " + orderId);
+            }
+        } catch (Exception e) {
+            System.err.println("Failed to process order message: " + e.getMessage());
+        }
+    }
+}
