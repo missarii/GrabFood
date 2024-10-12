@@ -48,3 +48,4 @@ public class Payment {
     }
 
     // Getters and Setters
+    public UUID getId() { return id; }
