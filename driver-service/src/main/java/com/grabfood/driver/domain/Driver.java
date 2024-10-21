@@ -7,3 +7,7 @@ import java.util.UUID;
 @Table(name = "drivers")
 public class Driver {
 
+    @Id
+    @GeneratedValue(strategy = GenerationType.UUID)
+    private UUID id;
+
