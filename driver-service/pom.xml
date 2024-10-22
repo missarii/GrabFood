@@ -11,3 +11,4 @@
 
     <artifactId>driver-service</artifactId>
 
+    <dependencies>
