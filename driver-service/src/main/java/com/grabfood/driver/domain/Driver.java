@@ -14,3 +14,9 @@ public class Driver {
     @Column(nullable = false)
     private UUID userId;
 
+    @Column(nullable = false)
+    private String name;
+
+    @Column(nullable = false, unique = true)
+    private String licenseNumber;
+
