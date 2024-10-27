@@ -14,3 +14,6 @@ import java.util.UUID;
 @RequestMapping("/api/v1/drivers")
 public class DriverController {
 
+    @Autowired
+    private DriverRepository driverRepository;
+
