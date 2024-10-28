@@ -17,3 +17,6 @@ public class DriverController {
     @Autowired
     private DriverRepository driverRepository;
 
+    @Autowired
+    private KafkaTemplate<String, Object> kafkaTemplate;
+
