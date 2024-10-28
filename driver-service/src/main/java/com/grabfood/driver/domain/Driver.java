@@ -20,3 +20,6 @@ public class Driver {
     @Column(nullable = false, unique = true)
     private String licenseNumber;
 
+    @Column(nullable = false, unique = true)
+    private String vehiclePlateNumber;
+
