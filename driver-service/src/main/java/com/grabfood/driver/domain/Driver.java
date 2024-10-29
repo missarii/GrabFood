@@ -23,3 +23,6 @@ public class Driver {
     @Column(nullable = false, unique = true)
     private String vehiclePlateNumber;
 
+    @Enumerated(EnumType.STRING)
+    private DriverStatus status;
+
