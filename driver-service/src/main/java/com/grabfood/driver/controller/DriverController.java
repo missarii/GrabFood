@@ -20,3 +20,8 @@ public class DriverController {
     @Autowired
     private KafkaTemplate<String, Object> kafkaTemplate;
 
+    @PostMapping
+    public ResponseEntity<Driver> registerDriver(@RequestBody Driver driver) {
+        return ResponseEntity.ok(driverRepository.save(driver));
+    }
+
