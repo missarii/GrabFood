@@ -26,3 +26,7 @@ public class Driver {
     @Enumerated(EnumType.STRING)
     private DriverStatus status;
 
+    public enum DriverStatus {
+        OFFLINE, AVAILABLE, ON_JOB
+    }
+
