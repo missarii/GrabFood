@@ -25,3 +25,10 @@ public class DriverController {
         return ResponseEntity.ok(driverRepository.save(driver));
     }
 
+    @PatchMapping("/{driverId}/status")
+    public ResponseEntity<?> updateStatus(@PathVariable UUID driverId, @RequestParam String status) {
+        Optional<Driver> driverOpt = driverRepository.findById(driverId);
+        if (driverOpt.isEmpty()) {
+            return ResponseEntity.notFound().build();
+        }
+
