@@ -30,3 +30,7 @@ public class Driver {
         OFFLINE, AVAILABLE, ON_JOB
     }
 
+    public Driver() {
+        this.status = DriverStatus.OFFLINE;
+    }
+
