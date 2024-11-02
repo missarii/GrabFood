@@ -32,3 +32,4 @@ public class DriverController {
             return ResponseEntity.notFound().build();
         }
 
+        Driver driver = driverOpt.get();
