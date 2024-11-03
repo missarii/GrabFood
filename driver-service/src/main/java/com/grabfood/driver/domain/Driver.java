@@ -34,3 +34,4 @@ public class Driver {
         this.status = DriverStatus.OFFLINE;
     }
 
+    // Getters and Setters
