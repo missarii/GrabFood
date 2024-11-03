@@ -33,3 +33,11 @@ public class DriverController {
         }
 
         Driver driver = driverOpt.get();
+        try {
+            driver.setStatus(Driver.DriverStatus.valueOf(status.toUpperCase()));
+            return ResponseEntity.ok(driverRepository.save(driver));
+        } catch (IllegalArgumentException e) {
+            return ResponseEntity.badRequest().body("Invalid status");
+        }
+    }
+
