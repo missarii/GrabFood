@@ -42,3 +42,8 @@ public class DriverController {
     }
 
     @PostMapping("/{driverId}/location")
+    public ResponseEntity<?> updateLocation(@PathVariable UUID driverId, @RequestParam double lat, @RequestParam double lng) {
+        // Send location update to Kafka for tracking and delivery service to consume
+        String locationMessage = String.format("{\"driverId\":\"%s\",\"lat\":%f,\"lng\":%f}", driverId, lat, lng);
+        kafkaTemplate.send("driver.location.updated", driverId.toString(), locationMessage);
+        
