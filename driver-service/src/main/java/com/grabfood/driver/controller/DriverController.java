@@ -47,3 +47,6 @@ public class DriverController {
         String locationMessage = String.format("{\"driverId\":\"%s\",\"lat\":%f,\"lng\":%f}", driverId, lat, lng);
         kafkaTemplate.send("driver.location.updated", driverId.toString(), locationMessage);
         
+        return ResponseEntity.ok().build();
+    }
+}
