@@ -4,3 +4,11 @@ import jakarta.persistence.*;
 import java.time.LocalDateTime;
 import java.util.UUID;
 
+/**
+ * Tracks real-time driver GPS coordinates streamed via Kafka.
+ * Each entry represents a point-in-time location snapshot.
+ */
+@Entity
+@Table(name = "driver_location_history")
+public class DriverLocationSnapshot {
+
