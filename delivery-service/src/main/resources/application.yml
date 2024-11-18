@@ -3,3 +3,13 @@ server:
 
 spring:
   application:
+    name: delivery-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/grabfood_db
+    username: grabfood
+    password: password
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
