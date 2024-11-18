@@ -11,3 +11,4 @@
 
     <artifactId>delivery-service</artifactId>
 
+    <dependencies>
