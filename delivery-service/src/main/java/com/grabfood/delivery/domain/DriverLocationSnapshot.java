@@ -12,3 +12,7 @@ import java.util.UUID;
 @Table(name = "driver_location_history")
 public class DriverLocationSnapshot {
 
+    @Id
+    @GeneratedValue(strategy = GenerationType.UUID)
+    private UUID id;
+
