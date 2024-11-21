@@ -10,3 +10,7 @@ import java.time.LocalDateTime;
 import java.util.Optional;
 import java.util.UUID;
 
+@RestController
+@RequestMapping("/api/v1/deliveries")
+public class DeliveryController {
+
