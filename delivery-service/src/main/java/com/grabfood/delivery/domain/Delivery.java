@@ -15,3 +15,6 @@ public class Delivery {
     @Column(nullable = false)
     private UUID orderId;
 
+    @Column(nullable = false)
+    private UUID driverId;
+
