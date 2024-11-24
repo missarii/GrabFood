@@ -15,3 +15,6 @@ import java.util.UUID;
 @Service
 public class DeliveryListenerService {
 
+    @Autowired
+    private DeliveryRepository deliveryRepository;
+
