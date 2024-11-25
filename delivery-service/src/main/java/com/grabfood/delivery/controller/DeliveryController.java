@@ -14,3 +14,6 @@ import java.util.UUID;
 @RequestMapping("/api/v1/deliveries")
 public class DeliveryController {
 
+    @Autowired
+    private DeliveryRepository deliveryRepository;
+
