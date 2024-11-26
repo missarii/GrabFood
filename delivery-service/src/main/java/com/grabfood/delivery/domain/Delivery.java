@@ -18,3 +18,6 @@ public class Delivery {
     @Column(nullable = false)
     private UUID driverId;
 
+    @Enumerated(EnumType.STRING)
+    private DeliveryStatus status;
+
