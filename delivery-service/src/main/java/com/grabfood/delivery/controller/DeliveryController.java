@@ -17,3 +17,10 @@ public class DeliveryController {
     @Autowired
     private DeliveryRepository deliveryRepository;
 
+    @GetMapping("/order/{orderId}")
+    public ResponseEntity<Delivery> getDeliveryStatus(@PathVariable UUID orderId) {
+        return deliveryRepository.findByOrderId(orderId)
+                .map(ResponseEntity::ok)
+                .orElse(ResponseEntity.notFound().build());
+    }
+
