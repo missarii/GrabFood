@@ -19,3 +19,9 @@ public class DriverLocationSnapshot {
     @Column(nullable = false)
     private UUID driverId;
 
+    @Column(nullable = false)
+    private Double latitude;
+
+    @Column(nullable = false)
+    private Double longitude;
+
