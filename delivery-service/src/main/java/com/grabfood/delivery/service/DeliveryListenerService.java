@@ -18,3 +18,6 @@ public class DeliveryListenerService {
     @Autowired
     private DeliveryRepository deliveryRepository;
 
+    @Autowired
+    private ObjectMapper objectMapper;
+
