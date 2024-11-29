@@ -21,3 +21,9 @@ public class DeliveryListenerService {
     @Autowired
     private ObjectMapper objectMapper;
 
+    @KafkaListener(topics = "order.paid", groupId = "delivery-service-group")
+    public void handleOrderPaid(String message) {
+        try {
+            JsonNode paymentNode = objectMapper.readTree(message);
+            UUID orderId = UUID.fromString(paymentNode.get("orderId").asText());
+
