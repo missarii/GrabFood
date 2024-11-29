@@ -25,3 +25,6 @@ public class DriverLocationSnapshot {
     @Column(nullable = false)
     private Double longitude;
 
+    @Column(nullable = false)
+    private LocalDateTime recordedAt;
+
