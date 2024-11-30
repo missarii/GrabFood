@@ -24,3 +24,4 @@ public class DeliveryController {
                 .orElse(ResponseEntity.notFound().build());
     }
 
+    @PatchMapping("/{deliveryId}/status")
