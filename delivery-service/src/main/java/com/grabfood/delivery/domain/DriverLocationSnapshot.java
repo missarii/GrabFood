@@ -28,3 +28,7 @@ public class DriverLocationSnapshot {
     @Column(nullable = false)
     private LocalDateTime recordedAt;
 
+    // Computed ETA fields
+    private Double distanceToDestinationKm;
+    private Integer estimatedMinutesRemaining;
+
