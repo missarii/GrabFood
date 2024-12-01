@@ -26,3 +26,7 @@ public class Delivery {
     private LocalDateTime deliveredAt;
     private LocalDateTime estimatedDeliveryTime;
 
+    public enum DeliveryStatus {
+        ASSIGNED, AT_RESTAURANT, PICKED_UP, ON_THE_WAY, DELIVERED, FAILED
+    }
+
