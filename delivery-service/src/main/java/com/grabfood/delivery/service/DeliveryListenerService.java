@@ -27,3 +27,4 @@ public class DeliveryListenerService {
             JsonNode paymentNode = objectMapper.readTree(message);
             UUID orderId = UUID.fromString(paymentNode.get("orderId").asText());
 
+            Optional<Delivery> existing = deliveryRepository.findByOrderId(orderId);
