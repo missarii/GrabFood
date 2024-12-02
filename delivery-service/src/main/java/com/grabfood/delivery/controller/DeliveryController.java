@@ -25,3 +25,9 @@ public class DeliveryController {
     }
 
     @PatchMapping("/{deliveryId}/status")
+    public ResponseEntity<?> updateStatus(@PathVariable UUID deliveryId, @RequestParam String status) {
+        Optional<Delivery> deliveryOpt = deliveryRepository.findById(deliveryId);
+        if (deliveryOpt.isEmpty()) {
+            return ResponseEntity.notFound().build();
+        }
+
