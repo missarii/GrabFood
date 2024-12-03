@@ -30,3 +30,8 @@ public class Delivery {
         ASSIGNED, AT_RESTAURANT, PICKED_UP, ON_THE_WAY, DELIVERED, FAILED
     }
 
+    public Delivery() {
+        this.status = DeliveryStatus.ASSIGNED;
+        this.assignedAt = LocalDateTime.now();
+    }
+
