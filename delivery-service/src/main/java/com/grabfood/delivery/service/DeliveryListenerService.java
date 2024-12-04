@@ -28,3 +28,12 @@ public class DeliveryListenerService {
             UUID orderId = UUID.fromString(paymentNode.get("orderId").asText());
 
             Optional<Delivery> existing = deliveryRepository.findByOrderId(orderId);
+            if (existing.isEmpty()) {
+                Delivery delivery = new Delivery();
+                delivery.setOrderId(orderId);
+                // Mocking Driver Assignment
+                delivery.setDriverId(UUID.randomUUID()); 
+                delivery.setStatus(Delivery.DeliveryStatus.ASSIGNED);
+                delivery.setEstimatedDeliveryTime(LocalDateTime.now().plusMinutes(45));
+                deliveryRepository.save(delivery);
+                
