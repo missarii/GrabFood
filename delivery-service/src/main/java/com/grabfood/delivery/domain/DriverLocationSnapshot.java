@@ -32,3 +32,7 @@ public class DriverLocationSnapshot {
     private Double distanceToDestinationKm;
     private Integer estimatedMinutesRemaining;
 
+    public DriverLocationSnapshot() {
+        this.recordedAt = LocalDateTime.now();
+    }
+
