@@ -31,3 +31,8 @@ public class DeliveryController {
             return ResponseEntity.notFound().build();
         }
 
+        Delivery delivery = deliveryOpt.get();
+        try {
+            Delivery.DeliveryStatus newStatus = Delivery.DeliveryStatus.valueOf(status.toUpperCase());
+            delivery.setStatus(newStatus);
+            
