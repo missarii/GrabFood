@@ -35,3 +35,4 @@ public class Delivery {
         this.assignedAt = LocalDateTime.now();
     }
 
+    // Getters and Setters
