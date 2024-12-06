@@ -36,3 +36,4 @@ public class DriverLocationSnapshot {
         this.recordedAt = LocalDateTime.now();
     }
 
+    /**
