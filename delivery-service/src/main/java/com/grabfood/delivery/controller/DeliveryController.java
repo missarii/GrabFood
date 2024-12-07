@@ -36,3 +36,9 @@ public class DeliveryController {
             Delivery.DeliveryStatus newStatus = Delivery.DeliveryStatus.valueOf(status.toUpperCase());
             delivery.setStatus(newStatus);
             
+            if (newStatus == Delivery.DeliveryStatus.PICKED_UP) {
+                delivery.setPickedUpAt(LocalDateTime.now());
+            } else if (newStatus == Delivery.DeliveryStatus.DELIVERED) {
+                delivery.setDeliveredAt(LocalDateTime.now());
+            }
+
