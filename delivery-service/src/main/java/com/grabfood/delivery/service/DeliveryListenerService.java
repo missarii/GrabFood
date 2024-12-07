@@ -37,3 +37,4 @@ public class DeliveryListenerService {
                 delivery.setEstimatedDeliveryTime(LocalDateTime.now().plusMinutes(45));
                 deliveryRepository.save(delivery);
                 
+                System.out.println("Assigned Driver to Order: " + orderId);
