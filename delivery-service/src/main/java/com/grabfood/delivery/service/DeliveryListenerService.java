@@ -38,3 +38,9 @@ public class DeliveryListenerService {
                 deliveryRepository.save(delivery);
                 
                 System.out.println("Assigned Driver to Order: " + orderId);
+            }
+        } catch (Exception e) {
+            System.err.println("Failed to process payment message: " + e.getMessage());
+        }
+    }
+}
