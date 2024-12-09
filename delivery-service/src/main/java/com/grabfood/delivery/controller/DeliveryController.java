@@ -42,3 +42,4 @@ public class DeliveryController {
                 delivery.setDeliveredAt(LocalDateTime.now());
             }
 
+            return ResponseEntity.ok(deliveryRepository.save(delivery));
