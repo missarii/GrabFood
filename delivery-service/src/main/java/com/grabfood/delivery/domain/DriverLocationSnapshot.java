@@ -50,3 +50,4 @@ public class DriverLocationSnapshot {
         return R * c;
     }
 
+    /**
