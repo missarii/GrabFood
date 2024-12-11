@@ -43,3 +43,8 @@ public class DeliveryController {
             }
 
             return ResponseEntity.ok(deliveryRepository.save(delivery));
+        } catch (IllegalArgumentException e) {
+            return ResponseEntity.badRequest().body("Invalid status");
+        }
+    }
+}
