@@ -58,3 +58,4 @@ public class DriverLocationSnapshot {
         return (int) Math.ceil((distanceKm / avgSpeedKmh) * 60);
     }
 
+    // Getters & Setters
