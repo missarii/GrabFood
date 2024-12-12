@@ -51,3 +51,10 @@ public class DriverLocationSnapshot {
     }
 
     /**
+     * Compute ETA in minutes assuming average speed of 30 km/h in city traffic.
+     */
+    public static int etaMinutes(double distanceKm) {
+        double avgSpeedKmh = 30.0;
+        return (int) Math.ceil((distanceKm / avgSpeedKmh) * 60);
+    }
+
