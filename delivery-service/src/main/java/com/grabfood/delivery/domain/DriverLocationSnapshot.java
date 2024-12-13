@@ -59,3 +59,4 @@ public class DriverLocationSnapshot {
     }
 
     // Getters & Setters
+    public UUID getId() { return id; }
