@@ -70,3 +70,7 @@ public class DriverLocationSnapshot {
     public LocalDateTime getRecordedAt() { return recordedAt; }
     public void setRecordedAt(LocalDateTime recordedAt) { this.recordedAt = recordedAt; }
     public Double getDistanceToDestinationKm() { return distanceToDestinationKm; }
+    public void setDistanceToDestinationKm(Double distanceToDestinationKm) { this.distanceToDestinationKm = distanceToDestinationKm; }
+    public Integer getEstimatedMinutesRemaining() { return estimatedMinutesRemaining; }
+    public void setEstimatedMinutesRemaining(Integer estimatedMinutesRemaining) { this.estimatedMinutesRemaining = estimatedMinutesRemaining; }
+}
