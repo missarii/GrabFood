@@ -9,3 +9,6 @@ import org.springframework.stereotype.Service;
 @Service
 public class NotificationListenerService {
 
+    @Autowired
+    private ObjectMapper objectMapper;
+
