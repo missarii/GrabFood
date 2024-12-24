@@ -12,3 +12,4 @@ public class NotificationListenerService {
     @Autowired
     private ObjectMapper objectMapper;
 
+    @KafkaListener(topics = "order.created", groupId = "notification-service-group")
