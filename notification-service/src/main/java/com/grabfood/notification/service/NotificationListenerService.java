@@ -13,3 +13,15 @@ public class NotificationListenerService {
     private ObjectMapper objectMapper;
 
     @KafkaListener(topics = "order.created", groupId = "notification-service-group")
+    public void onOrderCreated(String message) {
+        try {
+            JsonNode node = objectMapper.readTree(message);
+            String orderId = node.path("id").asText();
+            String customerId = node.path("customerId").asText();
+            System.out.printf("[NOTIFICATION] 📦 ORDER PLACED — Order %s for customer %s. Awaiting payment.%n", orderId, customerId);
+            // TODO: Send push notification / SMS via Firebase / Twilio
+        } catch (Exception e) {
+            System.err.println("[NOTIFICATION] Failed to parse order.created: " + e.getMessage());
+        }
+    }
+
