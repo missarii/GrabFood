@@ -26,3 +26,4 @@ public class NotificationListenerService {
     }
 
     @KafkaListener(topics = "order.paid", groupId = "notification-service-group")
+    public void onOrderPaid(String message) {
