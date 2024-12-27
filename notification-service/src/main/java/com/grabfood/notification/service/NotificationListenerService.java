@@ -27,3 +27,13 @@ public class NotificationListenerService {
 
     @KafkaListener(topics = "order.paid", groupId = "notification-service-group")
     public void onOrderPaid(String message) {
+        try {
+            JsonNode node = objectMapper.readTree(message);
+            String orderId = node.path("orderId").asText();
+            System.out.printf("[NOTIFICATION] 💳 PAYMENT SUCCESS — Order %s confirmed. Notifying merchant.%n", orderId);
+            // TODO: Push to merchant app via WebSocket / FCM
+        } catch (Exception e) {
+            System.err.println("[NOTIFICATION] Failed to parse order.paid: " + e.getMessage());
+        }
+    }
+
