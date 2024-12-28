@@ -38,3 +38,4 @@ public class NotificationListenerService {
     }
 
     @KafkaListener(topics = "order.status.changed", groupId = "notification-service-group")
+    public void onOrderStatusChanged(String message) {
