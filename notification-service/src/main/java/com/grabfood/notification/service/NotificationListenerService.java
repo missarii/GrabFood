@@ -40,3 +40,12 @@ public class NotificationListenerService {
     @KafkaListener(topics = "order.status.changed", groupId = "notification-service-group")
     public void onOrderStatusChanged(String message) {
         try {
+            JsonNode node = objectMapper.readTree(message);
+            String orderId = node.path("orderId").asText();
+            String status = node.path("status").asText();
+            System.out.printf("[NOTIFICATION] 🔄 STATUS UPDATE — Order %s is now %s%n", orderId, status);
+        } catch (Exception e) {
+            System.err.println("[NOTIFICATION] Failed to parse order.status.changed: " + e.getMessage());
+        }
+    }
+}
