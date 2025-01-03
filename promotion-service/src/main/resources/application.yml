@@ -2,3 +2,7 @@ server:
   port: 8088
 spring:
   application:
+    name: promotion-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/grabfood_db
+    username: grabfood
