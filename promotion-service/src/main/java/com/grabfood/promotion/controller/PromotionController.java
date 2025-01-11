@@ -10,3 +10,10 @@ import java.math.BigDecimal;
 import java.util.List;
 import java.util.UUID;
 
+@RestController
+@RequestMapping("/api/v1/promotions")
+public class PromotionController {
+
+    @Autowired
+    private PromotionService promotionService;
+
