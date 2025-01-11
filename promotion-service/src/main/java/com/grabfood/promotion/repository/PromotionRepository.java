@@ -10,3 +10,7 @@ import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
 
+@Repository
+public interface PromotionRepository extends JpaRepository<Promotion, UUID> {
+    Optional<Promotion> findByCode(String code);
+
