@@ -16,3 +16,9 @@ public class Promotion {
     @Column(nullable = false, unique = true)
     private String code;
 
+    @Column(nullable = false)
+    private String description;
+
+    @Enumerated(EnumType.STRING)
+    private DiscountType discountType;
+
