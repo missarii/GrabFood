@@ -14,3 +14,6 @@ import java.util.UUID;
 public interface PromotionRepository extends JpaRepository<Promotion, UUID> {
     Optional<Promotion> findByCode(String code);
 
+    @Query("SELECT p FROM Promotion p WHERE p.active = true AND p.startDate <= :now AND p.endDate >= :now AND (p.merchantId IS NULL OR p.merchantId = :merchantId)")
+    List<Promotion> findActivePromotions(LocalDateTime now, UUID merchantId);
+}
