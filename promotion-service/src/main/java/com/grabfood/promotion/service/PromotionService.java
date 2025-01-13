@@ -14,3 +14,6 @@ import java.util.UUID;
 @Service
 public class PromotionService {
 
+    @Autowired
+    private PromotionRepository promotionRepository;
+
