@@ -17,3 +17,8 @@ public class PromotionController {
     @Autowired
     private PromotionService promotionService;
 
+    @PostMapping
+    public ResponseEntity<Promotion> create(@RequestBody Promotion promotion) {
+        return ResponseEntity.ok(promotionService.createPromotion(promotion));
+    }
+
