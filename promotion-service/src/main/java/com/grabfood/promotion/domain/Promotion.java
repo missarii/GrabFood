@@ -22,3 +22,6 @@ public class Promotion {
     @Enumerated(EnumType.STRING)
     private DiscountType discountType;
 
+    @Column(nullable = false)
+    private BigDecimal discountValue;
+
