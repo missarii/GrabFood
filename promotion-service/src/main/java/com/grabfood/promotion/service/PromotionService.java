@@ -17,3 +17,10 @@ public class PromotionService {
     @Autowired
     private PromotionRepository promotionRepository;
 
+    public Promotion createPromotion(Promotion promotion) {
+        if (promotionRepository.findByCode(promotion.getCode()).isPresent()) {
+            throw new IllegalArgumentException("Promotion code already exists: " + promotion.getCode());
+        }
+        return promotionRepository.save(promotion);
+    }
+
