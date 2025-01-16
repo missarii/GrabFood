@@ -22,3 +22,8 @@ public class PromotionController {
         return ResponseEntity.ok(promotionService.createPromotion(promotion));
     }
 
+    @GetMapping("/active")
+    public ResponseEntity<List<Promotion>> getActive(@RequestParam(required = false) UUID merchantId) {
+        return ResponseEntity.ok(promotionService.getActivePromotions(merchantId));
+    }
+
