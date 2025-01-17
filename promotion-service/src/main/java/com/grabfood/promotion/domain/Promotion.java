@@ -25,3 +25,9 @@ public class Promotion {
     @Column(nullable = false)
     private BigDecimal discountValue;
 
+    private BigDecimal minimumOrderAmount;
+    private BigDecimal maximumDiscountAmount;
+
+    @Column(nullable = false)
+    private LocalDateTime startDate;
+
