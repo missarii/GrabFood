@@ -24,3 +24,4 @@ public class PromotionService {
         return promotionRepository.save(promotion);
     }
 
+    public List<Promotion> getActivePromotions(UUID merchantId) {
