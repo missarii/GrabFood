@@ -27,3 +27,4 @@ public class PromotionController {
         return ResponseEntity.ok(promotionService.getActivePromotions(merchantId));
     }
 
+    @PostMapping("/apply")
