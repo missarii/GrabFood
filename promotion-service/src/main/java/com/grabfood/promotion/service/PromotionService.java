@@ -25,3 +25,6 @@ public class PromotionService {
     }
 
     public List<Promotion> getActivePromotions(UUID merchantId) {
+        return promotionRepository.findActivePromotions(LocalDateTime.now(), merchantId);
+    }
+
