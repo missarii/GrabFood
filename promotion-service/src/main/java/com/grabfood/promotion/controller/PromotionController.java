@@ -28,3 +28,12 @@ public class PromotionController {
     }
 
     @PostMapping("/apply")
+    public ResponseEntity<?> apply(@RequestParam String code, @RequestParam BigDecimal orderAmount) {
+        try {
+            BigDecimal discount = promotionService.applyPromotion(code, orderAmount);
+            return ResponseEntity.ok().body(new DiscountResponse(code, discount, orderAmount.subtract(discount)));
+        } catch (Exception e) {
+            return ResponseEntity.badRequest().body(e.getMessage());
+        }
+    }
+
