@@ -34,3 +34,7 @@ public class Promotion {
     @Column(nullable = false)
     private LocalDateTime endDate;
 
+    private int usageLimit;
+    private int usageCount;
+    private boolean active;
+
