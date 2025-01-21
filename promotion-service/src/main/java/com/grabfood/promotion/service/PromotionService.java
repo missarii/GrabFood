@@ -28,3 +28,7 @@ public class PromotionService {
         return promotionRepository.findActivePromotions(LocalDateTime.now(), merchantId);
     }
 
+    public Optional<Promotion> findByCode(String code) {
+        return promotionRepository.findByCode(code);
+    }
+
