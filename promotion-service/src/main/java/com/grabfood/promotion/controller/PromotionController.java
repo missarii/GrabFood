@@ -37,3 +37,5 @@ public class PromotionController {
         }
     }
 
+    record DiscountResponse(String code, BigDecimal discountAmount, BigDecimal finalAmount) {}
+}
