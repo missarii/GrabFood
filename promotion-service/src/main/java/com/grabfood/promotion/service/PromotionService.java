@@ -32,3 +32,11 @@ public class PromotionService {
         return promotionRepository.findByCode(code);
     }
 
+    /**
+     * Validates and applies a promotion code. Returns the discount amount.
+     * Increments usageCount atomically.
+     */
+    public BigDecimal applyPromotion(String code, BigDecimal orderAmount) {
+        Promotion promo = promotionRepository.findByCode(code)
+                .orElseThrow(() -> new IllegalArgumentException("Promotion not found: " + code));
+
