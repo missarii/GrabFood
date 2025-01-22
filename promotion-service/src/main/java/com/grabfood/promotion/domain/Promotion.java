@@ -38,3 +38,9 @@ public class Promotion {
     private int usageCount;
     private boolean active;
 
+    private UUID merchantId; // null means platform-wide
+
+    public enum DiscountType {
+        PERCENTAGE, FIXED_AMOUNT, FREE_DELIVERY
+    }
+
