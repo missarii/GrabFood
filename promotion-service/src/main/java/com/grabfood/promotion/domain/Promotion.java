@@ -44,3 +44,8 @@ public class Promotion {
         PERCENTAGE, FIXED_AMOUNT, FREE_DELIVERY
     }
 
+    public Promotion() {
+        this.active = true;
+        this.usageCount = 0;
+    }
+
