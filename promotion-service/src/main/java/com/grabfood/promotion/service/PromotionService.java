@@ -40,3 +40,4 @@ public class PromotionService {
         Promotion promo = promotionRepository.findByCode(code)
                 .orElseThrow(() -> new IllegalArgumentException("Promotion not found: " + code));
 
+        if (!promo.isValid()) {
