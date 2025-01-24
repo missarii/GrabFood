@@ -49,3 +49,9 @@ public class Promotion {
         this.usageCount = 0;
     }
 
+    public boolean isValid() {
+        LocalDateTime now = LocalDateTime.now();
+        return active && now.isAfter(startDate) && now.isBefore(endDate)
+                && (usageLimit == 0 || usageCount < usageLimit);
+    }
+
