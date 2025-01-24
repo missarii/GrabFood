@@ -41,3 +41,6 @@ public class PromotionService {
                 .orElseThrow(() -> new IllegalArgumentException("Promotion not found: " + code));
 
         if (!promo.isValid()) {
+            throw new IllegalStateException("Promotion is expired or exhausted: " + code);
+        }
+
