@@ -55,3 +55,4 @@ public class Promotion {
                 && (usageLimit == 0 || usageCount < usageLimit);
     }
 
+    public BigDecimal calculateDiscount(BigDecimal orderAmount) {
