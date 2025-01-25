@@ -44,3 +44,9 @@ public class PromotionService {
             throw new IllegalStateException("Promotion is expired or exhausted: " + code);
         }
 
+        BigDecimal discount = promo.calculateDiscount(orderAmount);
+        promo.setUsageCount(promo.getUsageCount() + 1);
+        promotionRepository.save(promo);
+        return discount;
+    }
+}
