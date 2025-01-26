@@ -56,3 +56,4 @@ public class Promotion {
     }
 
     public BigDecimal calculateDiscount(BigDecimal orderAmount) {
+        if (minimumOrderAmount != null && orderAmount.compareTo(minimumOrderAmount) < 0) {
