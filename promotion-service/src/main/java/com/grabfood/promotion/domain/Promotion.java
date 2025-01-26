@@ -57,3 +57,16 @@ public class Promotion {
 
     public BigDecimal calculateDiscount(BigDecimal orderAmount) {
         if (minimumOrderAmount != null && orderAmount.compareTo(minimumOrderAmount) < 0) {
+            return BigDecimal.ZERO;
+        }
+        BigDecimal discount = switch (discountType) {
+            case PERCENTAGE -> orderAmount.multiply(discountValue).divide(BigDecimal.valueOf(100));
+            case FIXED_AMOUNT -> discountValue;
+            case FREE_DELIVERY -> BigDecimal.ZERO; // Handled separately
+        };
+        if (maximumDiscountAmount != null && discount.compareTo(maximumDiscountAmount) > 0) {
+            return maximumDiscountAmount;
+        }
+        return discount;
+    }
+
