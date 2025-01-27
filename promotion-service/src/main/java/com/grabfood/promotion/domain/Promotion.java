@@ -71,3 +71,4 @@ public class Promotion {
     }
 
     // Getters & Setters
+    public UUID getId() { return id; }
