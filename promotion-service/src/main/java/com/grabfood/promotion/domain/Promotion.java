@@ -70,3 +70,4 @@ public class Promotion {
         return discount;
     }
 
+    // Getters & Setters
