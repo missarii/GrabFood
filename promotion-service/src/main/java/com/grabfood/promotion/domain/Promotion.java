@@ -93,3 +93,8 @@ public class Promotion {
     public void setUsageLimit(int usageLimit) { this.usageLimit = usageLimit; }
     public int getUsageCount() { return usageCount; }
     public void setUsageCount(int usageCount) { this.usageCount = usageCount; }
+    public boolean isActive() { return active; }
+    public void setActive(boolean active) { this.active = active; }
+    public UUID getMerchantId() { return merchantId; }
+    public void setMerchantId(UUID merchantId) { this.merchantId = merchantId; }
+}
