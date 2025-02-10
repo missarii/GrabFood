@@ -9,3 +9,9 @@ import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
 
+@Repository
+public interface RatingRepository extends JpaRepository<Rating, UUID> {
+    Optional<Rating> findByOrderId(UUID orderId);
+    List<Rating> findByMerchantId(UUID merchantId);
+    List<Rating> findByDriverId(UUID driverId);
+
