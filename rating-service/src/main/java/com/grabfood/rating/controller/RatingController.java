@@ -13,3 +13,6 @@ import java.util.UUID;
 @RequestMapping("/api/v1/ratings")
 public class RatingController {
 
+    @Autowired
+    private RatingRepository ratingRepository;
+
