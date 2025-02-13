@@ -18,3 +18,8 @@ public class Rating {
     @Column(nullable = false)
     private UUID customerId;
 
+    @Column(nullable = false)
+    private UUID merchantId;
+
+    private UUID driverId;
+
