@@ -16,3 +16,4 @@ public class RatingController {
     @Autowired
     private RatingRepository ratingRepository;
 
+    @PostMapping
