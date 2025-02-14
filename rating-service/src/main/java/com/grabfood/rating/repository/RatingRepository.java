@@ -18,3 +18,6 @@ public interface RatingRepository extends JpaRepository<Rating, UUID> {
     @Query("SELECT AVG(r.foodRating) FROM Rating r WHERE r.merchantId = :merchantId")
     Double avgFoodRatingByMerchant(UUID merchantId);
 
+    @Query("SELECT AVG(r.deliveryRating) FROM Rating r WHERE r.driverId = :driverId")
+    Double avgDeliveryRatingByDriver(UUID driverId);
+}
