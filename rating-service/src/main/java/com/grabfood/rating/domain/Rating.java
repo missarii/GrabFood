@@ -23,3 +23,9 @@ public class Rating {
 
     private UUID driverId;
 
+    @Column(nullable = false)
+    private int foodRating;          // 1-5
+
+    @Column(nullable = false)
+    private int deliveryRating;      // 1-5
+
