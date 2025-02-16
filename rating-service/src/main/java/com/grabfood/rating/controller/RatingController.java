@@ -17,3 +17,14 @@ public class RatingController {
     private RatingRepository ratingRepository;
 
     @PostMapping
+    public ResponseEntity<?> submitRating(@RequestBody Rating rating) {
+        if (ratingRepository.findByOrderId(rating.getOrderId()).isPresent()) {
+            return ResponseEntity.badRequest().body("Rating already submitted for this order");
+        }
+        if (rating.getFoodRating() < 1 || rating.getFoodRating() > 5
+                || rating.getDeliveryRating() < 1 || rating.getDeliveryRating() > 5) {
+            return ResponseEntity.badRequest().body("Ratings must be between 1 and 5");
+        }
+        return ResponseEntity.ok(ratingRepository.save(rating));
+    }
+
