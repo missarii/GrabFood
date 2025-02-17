@@ -29,3 +29,5 @@ public class Rating {
     @Column(nullable = false)
     private int deliveryRating;      // 1-5
 
+    private String comment;
+
