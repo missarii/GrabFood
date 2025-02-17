@@ -28,3 +28,8 @@ public class RatingController {
         return ResponseEntity.ok(ratingRepository.save(rating));
     }
 
+    @GetMapping("/merchant/{merchantId}")
+    public ResponseEntity<List<Rating>> getMerchantRatings(@PathVariable UUID merchantId) {
+        return ResponseEntity.ok(ratingRepository.findByMerchantId(merchantId));
+    }
+
