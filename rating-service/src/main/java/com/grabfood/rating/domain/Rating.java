@@ -31,3 +31,6 @@ public class Rating {
 
     private String comment;
 
+    @Column(nullable = false)
+    private LocalDateTime ratedAt;
+
