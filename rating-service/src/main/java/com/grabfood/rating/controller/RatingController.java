@@ -33,3 +33,4 @@ public class RatingController {
         return ResponseEntity.ok(ratingRepository.findByMerchantId(merchantId));
     }
 
+    @GetMapping("/merchant/{merchantId}/avg")
