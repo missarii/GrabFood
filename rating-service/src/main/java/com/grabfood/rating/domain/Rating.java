@@ -38,3 +38,4 @@ public class Rating {
         this.ratedAt = LocalDateTime.now();
     }
 
+    public UUID getId() { return id; }
