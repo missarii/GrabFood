@@ -34,3 +34,8 @@ public class RatingController {
     }
 
     @GetMapping("/merchant/{merchantId}/avg")
+    public ResponseEntity<?> getMerchantAvg(@PathVariable UUID merchantId) {
+        Double avg = ratingRepository.avgFoodRatingByMerchant(merchantId);
+        return ResponseEntity.ok().body(new AvgRatingResponse(merchantId, avg != null ? avg : 0.0));
+    }
+
