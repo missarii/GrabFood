@@ -39,3 +39,9 @@ public class RatingController {
         return ResponseEntity.ok().body(new AvgRatingResponse(merchantId, avg != null ? avg : 0.0));
     }
 
+    @GetMapping("/driver/{driverId}/avg")
+    public ResponseEntity<?> getDriverAvg(@PathVariable UUID driverId) {
+        Double avg = ratingRepository.avgDeliveryRatingByDriver(driverId);
+        return ResponseEntity.ok().body(new AvgRatingResponse(driverId, avg != null ? avg : 0.0));
+    }
+
