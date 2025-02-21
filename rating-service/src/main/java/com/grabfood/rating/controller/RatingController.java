@@ -45,3 +45,5 @@ public class RatingController {
         return ResponseEntity.ok().body(new AvgRatingResponse(driverId, avg != null ? avg : 0.0));
     }
 
+    record AvgRatingResponse(UUID entityId, Double averageRating) {}
+}
