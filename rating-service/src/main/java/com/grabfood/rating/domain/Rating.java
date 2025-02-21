@@ -49,3 +49,7 @@ public class Rating {
     public UUID getDriverId() { return driverId; }
     public void setDriverId(UUID driverId) { this.driverId = driverId; }
     public int getFoodRating() { return foodRating; }
+    public void setFoodRating(int foodRating) { this.foodRating = foodRating; }
+    public int getDeliveryRating() { return deliveryRating; }
+    public void setDeliveryRating(int deliveryRating) { this.deliveryRating = deliveryRating; }
+    public String getComment() { return comment; }
