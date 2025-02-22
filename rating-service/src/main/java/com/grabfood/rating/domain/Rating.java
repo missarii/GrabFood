@@ -53,3 +53,7 @@ public class Rating {
     public int getDeliveryRating() { return deliveryRating; }
     public void setDeliveryRating(int deliveryRating) { this.deliveryRating = deliveryRating; }
     public String getComment() { return comment; }
+    public void setComment(String comment) { this.comment = comment; }
+    public LocalDateTime getRatedAt() { return ratedAt; }
+    public void setRatedAt(LocalDateTime ratedAt) { this.ratedAt = ratedAt; }
+}
