@@ -1,0 +1,6 @@
+global:
+  imageTag: "latest"
+  imageRegistry: "ghcr.io/grabfood"
+  environment: "production"
+  slot: "blue"
+
