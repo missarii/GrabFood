@@ -2,3 +2,8 @@
 # Stage 1: Build
 FROM maven:3.9.6-eclipse-temurin-17 AS builder
 WORKDIR /app
+COPY pom.xml .
+COPY api-gateway/pom.xml api-gateway/
+COPY auth-service/pom.xml auth-service/
+COPY merchant-service/pom.xml merchant-service/
+COPY order-service/pom.xml order-service/
