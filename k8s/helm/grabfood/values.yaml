@@ -4,3 +4,4 @@ global:
   environment: "production"
   slot: "blue"
 
+services:
