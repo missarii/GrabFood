@@ -5,3 +5,15 @@ global:
   slot: "blue"
 
 services:
+  apiGateway:
+    name: api-gateway
+    port: 8080
+    replicas: 3
+    resources:
+      requests:
+        cpu: "250m"
+        memory: "512Mi"
+      limits:
+        cpu: "500m"
+        memory: "1Gi"
+
