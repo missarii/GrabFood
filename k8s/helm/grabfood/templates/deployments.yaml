@@ -7,3 +7,8 @@ metadata:
   namespace: {{ $.Release.Namespace }}
   labels:
     app: {{ $svc.name }}
+    version: {{ $.Values.global.imageTag | quote }}
+    slot: {{ $.Values.global.slot }}
+    part-of: grabfood-platform
+spec:
+  replicas: {{ $svc.replicas }}
