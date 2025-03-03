@@ -11,3 +11,7 @@ COPY payment-service/pom.xml payment-service/
 COPY driver-service/pom.xml driver-service/
 COPY delivery-service/pom.xml delivery-service/
 COPY notification-service/pom.xml notification-service/
+COPY promotion-service/pom.xml promotion-service/
+COPY rating-service/pom.xml rating-service/
+# Pre-download dependencies
+RUN mvn dependency:go-offline -B
