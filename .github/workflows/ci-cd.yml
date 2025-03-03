@@ -10,3 +10,14 @@ env:
   REGISTRY: ghcr.io
   IMAGE_PREFIX: ${{ github.repository_owner }}/grabfood
 
+jobs:
+  # ─────────────────────────────────────────────────────────
+  # STAGE 1: Build & Unit Tests
+  # ─────────────────────────────────────────────────────────
+  build-and-test:
+    name: Build & Test All Services
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
