@@ -8,3 +8,6 @@ keywords:
   - grabfood
   - food-delivery
   - microservices
+maintainers:
+  - name: GrabFood Engineering
+    email: platform@grabfood.example.com
