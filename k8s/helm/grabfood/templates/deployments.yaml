@@ -12,3 +12,8 @@ metadata:
     part-of: grabfood-platform
 spec:
   replicas: {{ $svc.replicas }}
+  selector:
+    matchLabels:
+      app: {{ $svc.name }}
+      slot: {{ $.Values.global.slot }}
+  template:
