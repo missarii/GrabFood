@@ -15,3 +15,17 @@ COPY promotion-service/pom.xml promotion-service/
 COPY rating-service/pom.xml rating-service/
 # Pre-download dependencies
 RUN mvn dependency:go-offline -B
+# Copy sources and build
+COPY api-gateway/src api-gateway/src
+COPY auth-service/src auth-service/src
+COPY merchant-service/src merchant-service/src
+COPY order-service/src order-service/src
+COPY payment-service/src payment-service/src
+COPY driver-service/src driver-service/src
+COPY delivery-service/src delivery-service/src
+COPY notification-service/src notification-service/src
+COPY promotion-service/src promotion-service/src
+COPY rating-service/src rating-service/src
+ARG SERVICE_NAME
+RUN mvn clean package -pl ${SERVICE_NAME} -DskipTests -B
+
