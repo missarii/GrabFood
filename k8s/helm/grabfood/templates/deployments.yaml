@@ -17,3 +17,7 @@ spec:
       app: {{ $svc.name }}
       slot: {{ $.Values.global.slot }}
   template:
+    metadata:
+      labels:
+        app: {{ $svc.name }}
+        slot: {{ $.Values.global.slot }}
