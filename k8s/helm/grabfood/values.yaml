@@ -18,3 +18,4 @@ services:
         memory: "1Gi"
 
   authService:
+    name: auth-service
