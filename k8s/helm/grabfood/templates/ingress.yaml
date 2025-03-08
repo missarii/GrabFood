@@ -14,3 +14,7 @@ spec:
   tls:
     - hosts:
         - api.grabfood.example.com
+      secretName: grabfood-tls
+  rules:
+    - host: api.grabfood.example.com
+      http:
