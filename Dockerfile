@@ -29,3 +29,4 @@ COPY rating-service/src rating-service/src
 ARG SERVICE_NAME
 RUN mvn clean package -pl ${SERVICE_NAME} -DskipTests -B
 
+# Stage 2: Runtime
