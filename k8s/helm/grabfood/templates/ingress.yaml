@@ -18,3 +18,7 @@ spec:
   rules:
     - host: api.grabfood.example.com
       http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
