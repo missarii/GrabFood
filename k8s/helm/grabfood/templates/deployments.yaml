@@ -21,3 +21,8 @@ spec:
       labels:
         app: {{ $svc.name }}
         slot: {{ $.Values.global.slot }}
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/path: "/actuator/prometheus"
+        prometheus.io/port: {{ $svc.port | quote }}
+    spec:
