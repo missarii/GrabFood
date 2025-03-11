@@ -28,3 +28,13 @@ jobs:
           distribution: 'temurin'
           cache: maven
 
+      - name: Build & run tests
+        run: mvn clean verify -B
+
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results
+          path: '**/target/surefire-reports/*.xml'
+
