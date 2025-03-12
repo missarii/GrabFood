@@ -26,3 +26,8 @@ spec:
         prometheus.io/path: "/actuator/prometheus"
         prometheus.io/port: {{ $svc.port | quote }}
     spec:
+      containers:
+        - name: {{ $svc.name }}
+          image: "{{ $.Values.global.imageRegistry }}/{{ $svc.name }}:{{ $.Values.global.imageTag }}"
+          imagePullPolicy: Always
+          ports:
