@@ -30,3 +30,14 @@ services:
         memory: "1Gi"
 
   merchantService:
+    name: merchant-service
+    port: 8082
+    replicas: 2
+    resources:
+      requests:
+        cpu: "200m"
+        memory: "512Mi"
+      limits:
+        cpu: "400m"
+        memory: "1Gi"
+
