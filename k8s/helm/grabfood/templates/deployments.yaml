@@ -31,3 +31,7 @@ spec:
           image: "{{ $.Values.global.imageRegistry }}/{{ $svc.name }}:{{ $.Values.global.imageTag }}"
           imagePullPolicy: Always
           ports:
+            - containerPort: {{ $svc.port }}
+          env:
+            - name: SPRING_PROFILES_ACTIVE
+              value: {{ $.Values.global.environment }}
