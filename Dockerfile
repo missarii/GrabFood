@@ -32,3 +32,4 @@ RUN mvn clean package -pl ${SERVICE_NAME} -DskipTests -B
 # Stage 2: Runtime
 FROM eclipse-temurin:17-jre-alpine AS runtime
 WORKDIR /app
+ARG SERVICE_NAME
