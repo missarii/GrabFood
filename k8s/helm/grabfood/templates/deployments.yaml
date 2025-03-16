@@ -35,3 +35,8 @@ spec:
           env:
             - name: SPRING_PROFILES_ACTIVE
               value: {{ $.Values.global.environment }}
+            - name: SPRING_DATASOURCE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: grabfood-db-secret
+                  key: url
