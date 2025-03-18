@@ -33,3 +33,11 @@ RUN mvn clean package -pl ${SERVICE_NAME} -DskipTests -B
 FROM eclipse-temurin:17-jre-alpine AS runtime
 WORKDIR /app
 ARG SERVICE_NAME
+ARG SERVICE_PORT
+COPY --from=builder /app/${SERVICE_NAME}/target/*.jar app.jar
+EXPOSE ${SERVICE_PORT}
+ENTRYPOINT ["java", \
+  "-XX:+UseContainerSupport", \
+  "-XX:MaxRAMPercentage=75.0", \
+  "-Djava.security.egd=file:/dev/./urandom", \
+  "-jar", "app.jar"]
