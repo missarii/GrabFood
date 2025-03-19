@@ -43,3 +43,13 @@ services:
 
   orderService:
     name: order-service
+    port: 8083
+    replicas: 5
+    resources:
+      requests:
+        cpu: "500m"
+        memory: "1Gi"
+      limits:
+        cpu: "1000m"
+        memory: "2Gi"
+
