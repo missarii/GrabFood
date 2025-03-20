@@ -62,3 +62,4 @@ jobs:
           name: security-report
           path: reports/dependency-check-report.html
 
+  # ─────────────────────────────────────────────────────────
