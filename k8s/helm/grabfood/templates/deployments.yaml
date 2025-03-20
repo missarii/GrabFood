@@ -45,3 +45,7 @@ spec:
                 secretKeyRef:
                   name: grabfood-db-secret
                   key: username
+            - name: SPRING_DATASOURCE_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: grabfood-db-secret
