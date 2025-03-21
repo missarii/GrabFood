@@ -49,3 +49,8 @@ spec:
               valueFrom:
                 secretKeyRef:
                   name: grabfood-db-secret
+                  key: password
+            - name: SPRING_KAFKA_BOOTSTRAP_SERVERS
+              value: "kafka:9092"
+            - name: SPRING_REDIS_HOST
+              value: "redis-master"
