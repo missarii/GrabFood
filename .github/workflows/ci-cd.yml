@@ -63,3 +63,12 @@ jobs:
           path: reports/dependency-check-report.html
 
   # ─────────────────────────────────────────────────────────
+  # STAGE 3: Build & Push Docker Images
+  # ─────────────────────────────────────────────────────────
+  docker-build:
+    name: Build & Push Docker Images
+    runs-on: ubuntu-latest
+    needs: [build-and-test, security-scan]
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/develop'
+    strategy:
+      matrix:
