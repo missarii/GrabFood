@@ -54,3 +54,7 @@ spec:
               value: "kafka:9092"
             - name: SPRING_REDIS_HOST
               value: "redis-master"
+          resources:
+            requests:
+              cpu: {{ $svc.resources.requests.cpu }}
+              memory: {{ $svc.resources.requests.memory }}
