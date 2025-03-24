@@ -72,3 +72,10 @@ jobs:
     if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/develop'
     strategy:
       matrix:
+        service:
+          - name: api-gateway
+            port: 8080
+          - name: auth-service
+            port: 8081
+          - name: merchant-service
+            port: 8082
