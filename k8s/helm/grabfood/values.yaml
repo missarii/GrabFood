@@ -65,3 +65,4 @@ services:
         cpu: "1000m"
         memory: "2Gi"
 
+  driverService:
