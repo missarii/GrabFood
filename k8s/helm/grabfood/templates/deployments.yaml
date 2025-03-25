@@ -58,3 +58,8 @@ spec:
             requests:
               cpu: {{ $svc.resources.requests.cpu }}
               memory: {{ $svc.resources.requests.memory }}
+            limits:
+              cpu: {{ $svc.resources.limits.cpu }}
+              memory: {{ $svc.resources.limits.memory }}
+          livenessProbe:
+            httpGet:
