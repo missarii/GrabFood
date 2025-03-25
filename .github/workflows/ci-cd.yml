@@ -79,3 +79,9 @@ jobs:
             port: 8081
           - name: merchant-service
             port: 8082
+          - name: order-service
+            port: 8083
+          - name: payment-service
+            port: 8084
+          - name: driver-service
+            port: 8085
