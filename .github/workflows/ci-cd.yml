@@ -85,3 +85,15 @@ jobs:
             port: 8084
           - name: driver-service
             port: 8085
+          - name: delivery-service
+            port: 8086
+          - name: notification-service
+            port: 8087
+          - name: promotion-service
+            port: 8088
+          - name: rating-service
+            port: 8089
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
