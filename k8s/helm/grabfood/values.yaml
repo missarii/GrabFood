@@ -66,3 +66,4 @@ services:
         memory: "2Gi"
 
   driverService:
+    name: driver-service
