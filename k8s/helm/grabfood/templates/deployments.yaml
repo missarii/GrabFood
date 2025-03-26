@@ -63,3 +63,8 @@ spec:
               memory: {{ $svc.resources.limits.memory }}
           livenessProbe:
             httpGet:
+              path: /actuator/health/liveness
+              port: {{ $svc.port }}
+            initialDelaySeconds: 60
+            periodSeconds: 30
+            failureThreshold: 3
