@@ -78,3 +78,14 @@ services:
         memory: "1Gi"
 
   deliveryService:
+    name: delivery-service
+    port: 8086
+    replicas: 3
+    resources:
+      requests:
+        cpu: "250m"
+        memory: "512Mi"
+      limits:
+        cpu: "500m"
+        memory: "1Gi"
+
