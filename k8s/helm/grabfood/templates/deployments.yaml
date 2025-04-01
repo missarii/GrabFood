@@ -82,3 +82,7 @@ metadata:
   name: {{ $svc.name }}
   namespace: {{ $.Release.Namespace }}
   labels:
+    app: {{ $svc.name }}
+spec:
+  selector:
+    app: {{ $svc.name }}
