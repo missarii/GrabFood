@@ -86,3 +86,8 @@ metadata:
 spec:
   selector:
     app: {{ $svc.name }}
+    slot: {{ $.Values.global.slot }}
+  ports:
+    - port: {{ $svc.port }}
+      targetPort: {{ $svc.port }}
+      protocol: TCP
