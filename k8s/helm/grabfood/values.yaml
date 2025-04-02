@@ -90,3 +90,4 @@ services:
         memory: "1Gi"
 
   notificationService:
+    name: notification-service
