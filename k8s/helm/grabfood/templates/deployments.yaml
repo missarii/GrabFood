@@ -91,3 +91,8 @@ spec:
     - port: {{ $svc.port }}
       targetPort: {{ $svc.port }}
       protocol: TCP
+  type: ClusterIP
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
