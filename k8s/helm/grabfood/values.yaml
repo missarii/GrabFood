@@ -102,3 +102,14 @@ services:
         memory: "512Mi"
 
   promotionService:
+    name: promotion-service
+    port: 8088
+    replicas: 2
+    resources:
+      requests:
+        cpu: "200m"
+        memory: "512Mi"
+      limits:
+        cpu: "400m"
+        memory: "1Gi"
+
