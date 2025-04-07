@@ -134,3 +134,12 @@ jobs:
       - name: Configure kubeconfig
         run: echo "${{ secrets.KUBE_CONFIG_STAGING }}" | base64 -d > ~/.kube/config
 
+      - name: Deploy with Helm
+        run: |
+          helm upgrade --install grabfood k8s/helm/grabfood \
+            --namespace grabfood-staging \
+            --create-namespace \
+            --set global.imageTag=${{ github.sha }} \
+            --set global.environment=staging \
+            --wait --timeout=5m
+
