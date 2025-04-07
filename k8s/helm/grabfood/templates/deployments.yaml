@@ -100,3 +100,8 @@ metadata:
   namespace: {{ $.Release.Namespace }}
 spec:
   scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: {{ $svc.name }}
+  minReplicas: {{ $svc.replicas }}
+  maxReplicas: {{ mul $svc.replicas 3 }}
