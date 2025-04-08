@@ -105,3 +105,8 @@ spec:
     name: {{ $svc.name }}
   minReplicas: {{ $svc.replicas }}
   maxReplicas: {{ mul $svc.replicas 3 }}
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
