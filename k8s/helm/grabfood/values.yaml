@@ -114,3 +114,4 @@ services:
         memory: "1Gi"
 
   ratingService:
+    name: rating-service
