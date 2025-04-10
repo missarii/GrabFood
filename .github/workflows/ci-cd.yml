@@ -144,3 +144,17 @@ jobs:
             --wait --timeout=5m
 
   # ─────────────────────────────────────────────────────────
+  # STAGE 5: Deploy to Production (Blue-Green)
+  # ─────────────────────────────────────────────────────────
+  deploy-production:
+    name: Deploy to Production (Blue-Green)
+    runs-on: ubuntu-latest
+    needs: deploy-staging
+    if: github.ref == 'refs/heads/main'
+    environment:
+      name: production
+      url: https://api.grabfood.example.com
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
