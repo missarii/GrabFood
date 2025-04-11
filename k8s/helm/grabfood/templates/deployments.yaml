@@ -114,3 +114,8 @@ spec:
           averageUtilization: 70
     - type: Resource
       resource:
+        name: memory
+        target:
+          type: Utilization
+          averageUtilization: 80
+{{- end }}
