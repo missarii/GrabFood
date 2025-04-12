@@ -125,3 +125,4 @@ services:
         cpu: "400m"
         memory: "1Gi"
 
+postgresql:
