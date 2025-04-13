@@ -126,3 +126,9 @@ services:
         memory: "1Gi"
 
 postgresql:
+  enabled: true
+  auth:
+    database: grabfood_db
+    username: grabfood
+    existingSecret: grabfood-db-secret
+
