@@ -164,3 +164,13 @@ jobs:
       - name: Configure kubeconfig
         run: echo "${{ secrets.KUBE_CONFIG_PRODUCTION }}" | base64 -d > ~/.kube/config
 
+      - name: Deploy Green Stack
+        run: |
+          helm upgrade --install grabfood-green k8s/helm/grabfood \
+            --namespace grabfood-prod \
+            --create-namespace \
+            --set global.imageTag=${{ github.sha }} \
+            --set global.environment=production \
+            --set global.slot=green \
+            --wait --timeout=10m
+
