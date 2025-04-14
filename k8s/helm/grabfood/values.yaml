@@ -132,3 +132,7 @@ postgresql:
     username: grabfood
     existingSecret: grabfood-db-secret
 
+redis:
+  enabled: true
+  architecture: standalone
+
