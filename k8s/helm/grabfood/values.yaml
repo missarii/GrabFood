@@ -136,3 +136,8 @@ redis:
   enabled: true
   architecture: standalone
 
+kafka:
+  enabled: true
+  replicaCount: 3
+  zookeeper:
+    replicaCount: 3
