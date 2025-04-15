@@ -174,3 +174,9 @@ jobs:
             --set global.slot=green \
             --wait --timeout=10m
 
+      - name: Switch Traffic to Green
+        run: |
+          kubectl patch service grabfood-api-gateway \
+            -n grabfood-prod \
+            -p '{"spec":{"selector":{"slot":"green"}}}'
+
