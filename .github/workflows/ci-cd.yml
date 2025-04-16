@@ -180,3 +180,7 @@ jobs:
             -n grabfood-prod \
             -p '{"spec":{"selector":{"slot":"green"}}}'
 
+      - name: Validate Production Health
+        run: |
+          sleep 30
+          curl -f https://api.grabfood.example.com/actuator/health || exit 1
