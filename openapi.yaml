@@ -1,0 +1,20 @@
+openapi: 3.0.3
+info:
+  title: GrabFood Platform API
+  description: |
+    Complete RESTful API for the GrabFood food delivery platform.
+
+    ## Authentication
+    All endpoints (except `/auth/register` and `/auth/login`) require a Bearer JWT token.
+
+    ## User Roles
+    - **CONSUMER** – End-user ordering food
+    - **MERCHANT** – Restaurant partner managing menus and orders
+    - **DRIVER** – Delivery partner accepting jobs
+    - **ADMIN** – Platform operator
+
+  version: 1.0.0
+  contact:
+    name: GrabFood Platform Team
+    email: platform@grabfood.example.com
+
