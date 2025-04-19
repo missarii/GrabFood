@@ -2,3 +2,9 @@
 
 This artifact outlines the step-by-step Product Development Plan for building the GrabFood platform backend and DevOps architecture.
 
+## Phase 1: Foundation (Current)
+1. **Infrastructure Setup**: Create `docker-compose.yml` for local development (PostgreSQL, Redis, Kafka, Zookeeper, Elasticsearch).
+2. **Project Skeleton**: Create parent `pom.xml` to manage dependencies (Spring Boot, Spring Cloud, MapStruct, Lombok, etc.).
+3. **API Gateway**: Create the API Gateway microservice using Spring Cloud Gateway.
+4. **Service Registry / Config**: Set up Spring Cloud Config Server and Eureka (or rely on Kubernetes for production).
+
