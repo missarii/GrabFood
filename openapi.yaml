@@ -18,3 +18,31 @@ info:
     name: GrabFood Platform Team
     email: platform@grabfood.example.com
 
+servers:
+  - url: http://localhost:8080/api/v1
+    description: Local Development (via API Gateway)
+  - url: https://api.grabfood.example.com/api/v1
+    description: Production
+
+tags:
+  - name: Authentication
+    description: Register, login, and token refresh
+  - name: Restaurants
+    description: Discover and browse restaurants
+  - name: Menu
+    description: Manage menu categories and items
+  - name: Orders
+    description: Place and manage orders
+  - name: Group Orders
+    description: Collaborative group ordering
+  - name: Payments
+    description: Payment gateway integration
+  - name: Delivery & Tracking
+    description: Real-time delivery tracking
+  - name: Drivers
+    description: Driver management and GPS streaming
+  - name: Promotions
+    description: Discount codes and vouchers
+  - name: Ratings
+    description: Ratings and reviews
+
