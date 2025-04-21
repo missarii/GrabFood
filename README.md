@@ -2,3 +2,13 @@
 ## Production-Grade Food Delivery Backend
 > *Backend architecture comparable to a 15-month enterprise engineering effort.*
 
+[![CI/CD](https://img.shields.io/badge/CI/CD-GitHub_Actions-2088FF?logo=github-actions)](/.github/workflows/ci-cd.yml)
+[![Java](https://img.shields.io/badge/Java-17-ED8B00?logo=java)](https://openjdk.org/)
+[![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.2.x-6DB33F?logo=spring)](https://spring.io/projects/spring-boot)
+[![Kafka](https://img.shields.io/badge/Apache_Kafka-Event_Streaming-231F20?logo=apache-kafka)](https://kafka.apache.org/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-316192?logo=postgresql)](https://www.postgresql.org/)
+[![Docker](https://img.shields.io/badge/Docker-Multi_Stage-2496ED?logo=docker)](./Dockerfile)
+[![Kubernetes](https://img.shields.io/badge/Kubernetes-Helm_Charts-326CE5?logo=kubernetes)](./k8s/)
+
+---
+
