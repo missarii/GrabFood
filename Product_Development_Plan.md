@@ -8,3 +8,4 @@ This artifact outlines the step-by-step Product Development Plan for building th
 3. **API Gateway**: Create the API Gateway microservice using Spring Cloud Gateway.
 4. **Service Registry / Config**: Set up Spring Cloud Config Server and Eureka (or rely on Kubernetes for production).
 
+## Phase 2: Core Domain Services
