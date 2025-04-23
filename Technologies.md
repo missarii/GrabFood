@@ -11,3 +11,7 @@
 | **Jakarta EE APIs** | via Spring Boot 3 | JPA, Servlet, Validation, Transaction annotations |
 | **Maven** | 3.9+ | Multi-module build system, dependency management |
 
+---
+
+## 🍃 Spring Ecosystem
+
