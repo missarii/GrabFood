@@ -17,3 +17,16 @@ All services are independent Spring Boot applications communicating via REST (sy
 | Rate limiting | Per-client request throttling |
 | CORS | Cross-origin headers for browser clients |
 
+**Configured Routes:**
+```yaml
+/api/v1/auth/**      → auth-service:8081
+/api/v1/merchants/** → merchant-service:8082
+/api/v1/restaurants/** → merchant-service:8082
+/api/v1/orders/**    → order-service:8083
+/api/v1/payments/**  → payment-service:8084
+/api/v1/drivers/**   → driver-service:8085
+/api/v1/deliveries/** → delivery-service:8086
+/api/v1/promotions/** → promotion-service:8088
+/api/v1/ratings/**   → rating-service:8089
+```
+
