@@ -9,3 +9,7 @@ This artifact outlines the step-by-step Product Development Plan for building th
 4. **Service Registry / Config**: Set up Spring Cloud Config Server and Eureka (or rely on Kubernetes for production).
 
 ## Phase 2: Core Domain Services
+1. **Auth & User Service**: JWT authentication, user registration, role management.
+2. **Merchant Service**: Restaurant profiles, onboarding, operating hours.
+3. **Menu Catalog Service**: Categories, items, CQRS caching with Redis.
+
