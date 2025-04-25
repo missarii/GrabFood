@@ -15,3 +15,12 @@
 
 ## 🍃 Spring Ecosystem
 
+| Technology | Version | Purpose |
+|---|---|---|
+| **Spring Boot** | 3.2.3 | Auto-configuration, embedded Tomcat, actuator |
+| **Spring Cloud Gateway** | 2023.0.x | API Gateway reactive routing, filters |
+| **Spring Data JPA** | via Boot 3 | Repository pattern, JPQL queries |
+| **Spring Security** | via Boot 3 | Authentication, authorization, filter chain |
+| **Spring Kafka** | via Boot 3 | Kafka producer/consumer integration |
+| **Spring Web MVC** | via Boot 3 | RESTful controller layer |
+
