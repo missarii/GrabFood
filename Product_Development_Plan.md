@@ -13,3 +13,7 @@ This artifact outlines the step-by-step Product Development Plan for building th
 2. **Merchant Service**: Restaurant profiles, onboarding, operating hours.
 3. **Menu Catalog Service**: Categories, items, CQRS caching with Redis.
 
+## Phase 3: Order & Payment
+1. **Order Service**: Core order state machine, cart management, Saga pattern implementation.
+2. **Payment Service**: Wallet, Stripe mock, idempotency implementation.
+
