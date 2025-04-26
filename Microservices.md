@@ -30,3 +30,5 @@ All services are independent Spring Boot applications communicating via REST (sy
 /api/v1/ratings/**   → rating-service:8089
 ```
 
+---
+
