@@ -32,3 +32,15 @@ All services are independent Spring Boot applications communicating via REST (sy
 
 ---
 
+## 🔐 2. Auth Service (`auth-service`) — Port 8081
+
+**Framework:** Spring Boot + Spring Security + JJWT  
+**Database Tables:** `users`
+
+| Responsibility | Implementation |
+|---|---|
+| User registration | Saves user with BCrypt-hashed password |
+| JWT token generation | HS256-signed tokens with role claim |
+| Role-based access | CONSUMER / MERCHANT / DRIVER / ADMIN |
+| Spring Security integration | `UserDetailsServiceImpl` loads users from DB |
+
