@@ -24,3 +24,7 @@
 | **Spring Kafka** | via Boot 3 | Kafka producer/consumer integration |
 | **Spring Web MVC** | via Boot 3 | RESTful controller layer |
 
+---
+
+## 🗄️ Databases & Persistence
+
