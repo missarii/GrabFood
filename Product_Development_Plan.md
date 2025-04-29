@@ -17,3 +17,7 @@ This artifact outlines the step-by-step Product Development Plan for building th
 1. **Order Service**: Core order state machine, cart management, Saga pattern implementation.
 2. **Payment Service**: Wallet, Stripe mock, idempotency implementation.
 
+## Phase 4: Real-time & Logistics
+1. **Driver Service**: Driver profiles, WebSocket/Kafka for location streaming.
+2. **Delivery Service**: Geospatial queries (PostGIS), ETA calculation, routing.
+
