@@ -29,3 +29,13 @@
      │                          │              │
      │              ┌───────────▼──────────────▼──────────┐
      │              │        Apache Kafka Cluster          │
+     │              │  order.created / order.paid /        │
+     │              │  order.status.changed /              │
+     │              │  driver.location.updated             │
+     │              └──┬────────┬──────────┬──────────────┘
+     │                 ▼        ▼           ▼
+     │          delivery:8086  notification:8087  promotion:8088
+     │
+     └───────────► rating:8089
+```
+
