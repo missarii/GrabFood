@@ -85,3 +85,34 @@ paths:
         '401':
           description: Invalid credentials
 
+  # ─── RESTAURANTS ────────────────────────────────────────────────────────
+  /merchants:
+    get:
+      tags: [Restaurants]
+      summary: List all open restaurants
+      security:
+        - BearerAuth: []
+      responses:
+        '200':
+          description: List of open merchants
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Merchant'
+    post:
+      tags: [Restaurants]
+      summary: Onboard a new merchant (MERCHANT role)
+      security:
+        - BearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Merchant'
+      responses:
+        '200':
+          description: Merchant created
+
