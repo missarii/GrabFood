@@ -28,3 +28,10 @@
 
 ## 🗄️ Databases & Persistence
 
+| Technology | Version | Usage |
+|---|---|---|
+| **PostgreSQL** | 15 | Primary relational store for all transactional data |
+| **Hibernate ORM** | via Spring Boot | JPA implementation, DDL auto-generation |
+| **Redis** | 7 Alpine | Distributed caching (provisioned, future integrations) |
+| **Elasticsearch** | 8.9.0 | Full-text and geo-search (provisioned, future search service) |
+
