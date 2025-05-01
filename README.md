@@ -39,3 +39,7 @@
      └───────────► rating:8089
 ```
 
+---
+
+## 📦 Microservices Inventory (10 Services)
+
