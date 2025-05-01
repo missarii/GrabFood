@@ -44,3 +44,9 @@ All services are independent Spring Boot applications communicating via REST (sy
 | Role-based access | CONSUMER / MERCHANT / DRIVER / ADMIN |
 | Spring Security integration | `UserDetailsServiceImpl` loads users from DB |
 
+**Key Classes:**
+- [`User.java`](auth-service/src/main/java/com/grabfood/auth/domain/User.java) — JPA entity
+- [`JwtUtil.java`](auth-service/src/main/java/com/grabfood/auth/util/JwtUtil.java) — Token generation & parsing
+- [`AuthController.java`](auth-service/src/main/java/com/grabfood/auth/controller/AuthController.java) — `/register`, `/login`
+- [`SecurityConfig.java`](auth-service/src/main/java/com/grabfood/auth/config/SecurityConfig.java) — Spring Security filter chain
+
