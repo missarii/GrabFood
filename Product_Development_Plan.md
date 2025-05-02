@@ -21,3 +21,9 @@ This artifact outlines the step-by-step Product Development Plan for building th
 1. **Driver Service**: Driver profiles, WebSocket/Kafka for location streaming.
 2. **Delivery Service**: Geospatial queries (PostGIS), ETA calculation, routing.
 
+## Phase 5: DevOps & Kubernetes
+1. **Dockerization**: Create multi-stage `Dockerfile` for each service.
+2. **Kubernetes**: Helm charts for deployments, ingress, and configmaps.
+3. **CI/CD**: GitHub Actions workflows.
+
+
