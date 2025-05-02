@@ -35,3 +35,5 @@
 | **Redis** | 7 Alpine | Distributed caching (provisioned, future integrations) |
 | **Elasticsearch** | 8.9.0 | Full-text and geo-search (provisioned, future search service) |
 
+### Database Schema Coverage
+
