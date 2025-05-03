@@ -50,3 +50,16 @@ All services are independent Spring Boot applications communicating via REST (sy
 - [`AuthController.java`](auth-service/src/main/java/com/grabfood/auth/controller/AuthController.java) — `/register`, `/login`
 - [`SecurityConfig.java`](auth-service/src/main/java/com/grabfood/auth/config/SecurityConfig.java) — Spring Security filter chain
 
+---
+
+## 🏪 3. Merchant Service (`merchant-service`) — Port 8082
+
+**Database Tables:** `merchants`, `categories`, `menu_items`
+
+| Responsibility | Implementation |
+|---|---|
+| Restaurant onboarding | POST /merchants |
+| Menu management | Categories + MenuItems in normalized relational schema |
+| Open/closed status | `isOpen` flag with operating hours |
+| Item availability toggle | `available` field on MenuItem |
+
