@@ -43,3 +43,16 @@
 
 ## 📦 Microservices Inventory (10 Services)
 
+| Service | Port | DB Tables | Kafka | Role |
+|---|---|---|---|---|
+| `api-gateway` | 8080 | — | — | Routing, JWT, Rate-limit |
+| `auth-service` | 8081 | `users` | — | JWT Auth + BCrypt |
+| `merchant-service` | 8082 | `merchants`, `categories`, `menu_items` | — | Catalog Management |
+| `order-service` | 8083 | `orders`, `group_orders`, `group_order_participants` | Producer | Saga + State Machine |
+| `payment-service` | 8084 | `payments`, `idempotency_records` | Producer + Consumer | Idempotent Payments |
+| `driver-service` | 8085 | `drivers` | Producer | Location Streaming |
+| `delivery-service` | 8086 | `deliveries`, `driver_location_history` | Consumer | ETA + Dispatch |
+| `notification-service` | 8087 | — | Consumer | Push/SMS/Email hooks |
+| `promotion-service` | 8088 | `promotions` | — | Vouchers + Discounts |
+| `rating-service` | 8089 | `ratings` | — | Reviews + Avg scoring |
+
