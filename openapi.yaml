@@ -134,3 +134,25 @@ paths:
         '200':
           description: List of categories
 
+    post:
+      tags: [Menu]
+      summary: Add a category (MERCHANT role)
+      security:
+        - BearerAuth: []
+      parameters:
+        - name: merchantId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Category'
+      responses:
+        '200':
+          description: Category created
+
