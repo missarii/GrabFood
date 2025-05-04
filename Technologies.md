@@ -37,3 +37,14 @@
 
 ### Database Schema Coverage
 
+| Service | Tables |
+|---|---|
+| auth-service | `users` |
+| merchant-service | `merchants`, `categories`, `menu_items` |
+| order-service | `orders`, `group_orders`, `group_order_participants` |
+| payment-service | `payments`, `idempotency_records` |
+| driver-service | `drivers` |
+| delivery-service | `deliveries`, `driver_location_history` |
+| promotion-service | `promotions` |
+| rating-service | `ratings` |
+
