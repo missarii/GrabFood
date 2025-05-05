@@ -63,3 +63,8 @@ All services are independent Spring Boot applications communicating via REST (sy
 | Open/closed status | `isOpen` flag with operating hours |
 | Item availability toggle | `available` field on MenuItem |
 
+**Key Entities:**
+- `Merchant` — Restaurant profile with operating hours
+- `Category` — Menu section (e.g., "Burgers", "Drinks")
+- `MenuItem` — Individual dish with price and availability
+
