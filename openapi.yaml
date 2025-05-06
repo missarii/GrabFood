@@ -156,3 +156,20 @@ paths:
         '200':
           description: Category created
 
+  /merchants/categories/{categoryId}/items:
+    get:
+      tags: [Menu]
+      summary: Get menu items for a category
+      security:
+        - BearerAuth: []
+      parameters:
+        - name: categoryId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: List of menu items
+
