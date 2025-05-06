@@ -56,3 +56,5 @@
 | `promotion-service` | 8088 | `promotions` | — | Vouchers + Discounts |
 | `rating-service` | 8089 | `ratings` | — | Reviews + Avg scoring |
 
+---
+
