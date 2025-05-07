@@ -68,3 +68,12 @@ All services are independent Spring Boot applications communicating via REST (sy
 - `Category` — Menu section (e.g., "Burgers", "Drinks")
 - `MenuItem` — Individual dish with price and availability
 
+---
+
+## 🛒 4. Order Service (`order-service`) — Port 8083
+
+**Database Tables:** `orders`, `group_orders`, `group_order_participants`  
+**Kafka:** Produces `order.created`, `order.status.changed`; Consumes `order.paid`, `order.payment.failed`
+
+This is the core domain service with the most business complexity.
+
