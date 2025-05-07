@@ -48,3 +48,7 @@
 | promotion-service | `promotions` |
 | rating-service | `ratings` |
 
+---
+
+## 📡 Messaging & Event Streaming
+
