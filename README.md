@@ -58,3 +58,10 @@
 
 ---
 
+## 🚀 Quick Start (Local Development)
+
+### Prerequisites
+- Java 17+
+- Docker + Docker Compose
+- Maven 3.9+
+
