@@ -173,3 +173,25 @@ paths:
         '200':
           description: List of menu items
 
+    post:
+      tags: [Menu]
+      summary: Add a menu item (MERCHANT role)
+      security:
+        - BearerAuth: []
+      parameters:
+        - name: categoryId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/MenuItem'
+      responses:
+        '200':
+          description: Menu item created
+
