@@ -52,3 +52,8 @@
 
 ## 📡 Messaging & Event Streaming
 
+| Technology | Version | Purpose |
+|---|---|---|
+| **Apache Kafka** | 3.6.x (via Confluent 7.4.0) | Backbone for all asynchronous domain events |
+| **Apache Zookeeper** | via Confluent 7.4.0 | Kafka cluster coordination |
+
