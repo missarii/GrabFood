@@ -77,3 +77,13 @@ All services are independent Spring Boot applications communicating via REST (sy
 
 This is the core domain service with the most business complexity.
 
+### Order State Machine
+```
+CREATED → PAYMENT_PENDING → PAID → MERCHANT_ACCEPTED → PREPARING
+       → READY_FOR_PICKUP → DRIVER_ASSIGNED → PICKED_UP
+       → IN_TRANSIT → DELIVERED → COMPLETED
+
+Any state → CANCELLED (until PREPARING)
+```
+`OrderStateMachine.transition()` validates each step and throws on illegal transitions.
+
