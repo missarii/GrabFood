@@ -195,3 +195,24 @@ paths:
         '200':
           description: Menu item created
 
+  # ─── ORDERS ─────────────────────────────────────────────────────────────
+  /orders:
+    post:
+      tags: [Orders]
+      summary: Place a new order
+      security:
+        - BearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/OrderRequest'
+      responses:
+        '200':
+          description: Order placed, awaiting payment
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Order'
+
