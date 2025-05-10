@@ -65,3 +65,15 @@
 - Docker + Docker Compose
 - Maven 3.9+
 
+### 1. Start Infrastructure
+```bash
+docker-compose up -d
+```
+Starts: PostgreSQL 15, Redis 7, Kafka + Zookeeper, Elasticsearch 8.
+
+### 2. Build All Services
+```bash
+mvn clean install -DskipTests
+```
+Builds all 10 microservices in one multi-module Maven reactor.
+
