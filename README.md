@@ -77,3 +77,9 @@ mvn clean install -DskipTests
 ```
 Builds all 10 microservices in one multi-module Maven reactor.
 
+### 3. Run a Service
+```bash
+# Example: Start order-service
+cd order-service && mvn spring-boot:run
+```
+
