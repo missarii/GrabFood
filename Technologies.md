@@ -57,3 +57,13 @@
 | **Apache Kafka** | 3.6.x (via Confluent 7.4.0) | Backbone for all asynchronous domain events |
 | **Apache Zookeeper** | via Confluent 7.4.0 | Kafka cluster coordination |
 
+### Kafka Topics
+
+| Topic | Producer | Consumers |
+|---|---|---|
+| `order.created` | order-service | payment-service, notification-service |
+| `order.paid` | payment-service | order-service (Saga), delivery-service, notification-service |
+| `order.payment.failed` | payment-service | order-service (compensating Saga) |
+| `order.status.changed` | order-service | notification-service |
+| `driver.location.updated` | driver-service | delivery-service (ETA) |
+
