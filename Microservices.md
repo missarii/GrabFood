@@ -87,3 +87,14 @@ Any state → CANCELLED (until PREPARING)
 ```
 `OrderStateMachine.transition()` validates each step and throws on illegal transitions.
 
+### Saga Orchestration
+`OrderSagaOrchestrator` listens to:
+- `order.paid` → advance order to PAID, emit `order.status.changed`
+- `order.payment.failed` → **compensating transaction**: cancel order, emit `order.status.changed`
+
+### Group Order Feature
+1. Host creates session → gets shareable group ID
+2. Friends join via group ID within expiry window (default: 1 hour)
+3. Host locks when everyone is ready
+4. Host places the unified order
+
