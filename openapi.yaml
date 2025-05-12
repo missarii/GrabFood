@@ -216,3 +216,24 @@ paths:
               schema:
                 $ref: '#/components/schemas/Order'
 
+  /orders/{id}:
+    get:
+      tags: [Orders]
+      summary: Get order details
+      security:
+        - BearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Order details
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Order'
+
