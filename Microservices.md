@@ -98,3 +98,9 @@ Any state → CANCELLED (until PREPARING)
 3. Host locks when everyone is ready
 4. Host places the unified order
 
+**Key Classes:**
+- `OrderStateMachine` — Validated state transitions
+- `OrderSagaOrchestrator` — Distributed Saga pattern
+- `GroupOrderService` — Group session management
+- `GroupOrderController` — Create / Join / Lock / Get
+
