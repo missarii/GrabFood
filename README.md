@@ -83,3 +83,10 @@ Builds all 10 microservices in one multi-module Maven reactor.
 cd order-service && mvn spring-boot:run
 ```
 
+Or run a compiled JAR:
+```bash
+java -jar order-service/target/order-service-1.0.0-SNAPSHOT.jar
+```
+
+---
+
