@@ -237,3 +237,20 @@ paths:
               schema:
                 $ref: '#/components/schemas/Order'
 
+  /orders/customer/{customerId}:
+    get:
+      tags: [Orders]
+      summary: Get all orders for a customer
+      security:
+        - BearerAuth: []
+      parameters:
+        - name: customerId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: List of orders
+
