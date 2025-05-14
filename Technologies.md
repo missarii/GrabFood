@@ -69,3 +69,14 @@
 
 ---
 
+## 🔐 Security
+
+| Technology | Purpose |
+|---|---|
+| **JJWT 0.11.5** | JWT token generation and verification (HS256) |
+| **Spring Security** | Filter chain, role-based access control |
+| **BCrypt** | Password hashing (strength 10) |
+| **Idempotency Records** | Prevent duplicate payment processing |
+| **OWASP Dependency Check** | CI/CD security vulnerability scanning |
+| **cert-manager + Let's Encrypt** | Automated TLS certificate provisioning for production |
+
