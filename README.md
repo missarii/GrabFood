@@ -90,3 +90,12 @@ java -jar order-service/target/order-service-1.0.0-SNAPSHOT.jar
 
 ---
 
+## 🌊 Key End-to-End Flow
+
+```
+Consumer places order
+  └── POST /api/v1/orders
+        └── Order saved (status: CREATED)
+              └── [Kafka: order.created] ──► Payment Service creates PENDING intent
+                                        ──► Notification Service: "Order placed"
+
