@@ -104,3 +104,10 @@ Any state → CANCELLED (until PREPARING)
 - `GroupOrderService` — Group session management
 - `GroupOrderController` — Create / Join / Lock / Get
 
+---
+
+## 💳 5. Payment Service (`payment-service`) — Port 8084
+
+**Database Tables:** `payments`, `idempotency_records`  
+**Kafka:** Consumes `order.created`; Produces `order.paid`, `order.payment.failed`
+
