@@ -80,3 +80,5 @@
 | **OWASP Dependency Check** | CI/CD security vulnerability scanning |
 | **cert-manager + Let's Encrypt** | Automated TLS certificate provisioning for production |
 
+---
+
