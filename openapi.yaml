@@ -254,3 +254,17 @@ paths:
         '200':
           description: List of orders
 
+  # ─── GROUP ORDERS ────────────────────────────────────────────────────────
+  /group-orders:
+    post:
+      tags: [Group Orders]
+      summary: Create a group order session
+      security:
+        - BearerAuth: []
+      parameters:
+        - name: hostUserId
+          in: query
+          required: true
+          schema: { type: string, format: uuid }
+        - name: merchantId
+          in: query
