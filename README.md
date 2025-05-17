@@ -99,3 +99,10 @@ Consumer places order
               └── [Kafka: order.created] ──► Payment Service creates PENDING intent
                                         ──► Notification Service: "Order placed"
 
+Consumer confirms payment
+  └── POST /api/v1/payments/{orderId}/confirm
+        └── Payment confirmed (status: SUCCESS)
+              └── [Kafka: order.paid] ──► Order Saga: status → PAID
+                                    ──► Delivery Service: auto-assigns driver
+                                    ──► Notification Service: "Driver assigned"
+
