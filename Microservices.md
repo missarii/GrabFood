@@ -111,3 +111,11 @@ Any state → CANCELLED (until PREPARING)
 **Database Tables:** `payments`, `idempotency_records`  
 **Kafka:** Consumes `order.created`; Produces `order.paid`, `order.payment.failed`
 
+### Payment Flow
+1. Listens to `order.created` → auto-creates `PENDING` Payment record
+2. Consumer calls `/confirm` → payment processed → `order.paid` emitted
+
+### Idempotency Layer
+Every payment API call should include an `Idempotency-Key` header.  
+`IdempotencyRecord` stores the response so duplicate retries return the same result without recharging.
+
