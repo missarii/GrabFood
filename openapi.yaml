@@ -268,3 +268,13 @@ paths:
           schema: { type: string, format: uuid }
         - name: merchantId
           in: query
+          required: true
+          schema: { type: string, format: uuid }
+        - name: hostDisplayName
+          in: query
+          required: true
+          schema: { type: string }
+      responses:
+        '200':
+          description: Group order session created
+
