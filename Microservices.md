@@ -119,3 +119,14 @@ Any state → CANCELLED (until PREPARING)
 Every payment API call should include an `Idempotency-Key` header.  
 `IdempotencyRecord` stores the response so duplicate retries return the same result without recharging.
 
+### Gateway Abstraction (Extensible)
+| Method | Implementation |
+|---|---|
+| Wallet | Internal balance deduction (mock) |
+| COD | Flagged for cash collection on delivery |
+| Stripe/Adyen | Ready to wire up via gateway interface |
+
+---
+
+## 🚗 6. Driver Service (`driver-service`) — Port 8085
+
