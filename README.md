@@ -106,3 +106,11 @@ Consumer confirms payment
                                     ──► Delivery Service: auto-assigns driver
                                     ──► Notification Service: "Driver assigned"
 
+Driver streams location (every 5-10 sec)
+  └── POST /api/v1/drivers/{id}/location?lat=X&lng=Y
+        └── [Kafka: driver.location.updated] ──► Delivery ETA recalculated
+
+Driver delivers
+  └── PATCH /api/v1/deliveries/{id}/status?status=DELIVERED
+        └── [Kafka: order.status.changed] ──► Notification: "Delivered!"
+
