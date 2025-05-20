@@ -84,3 +84,11 @@
 
 ## 🐋 Containerization & Orchestration
 
+| Technology | Version | Purpose |
+|---|---|---|
+| **Docker** | Latest | Container images per microservice |
+| **Multi-stage Dockerfile** | — | Maven build stage + JRE-only runtime stage (smaller images) |
+| **Docker Compose** | v3.8 | Local development full-stack orchestration |
+| **Kubernetes** | 1.28+ | Production container orchestration |
+| **Helm** | 3.x | Kubernetes application packaging and deployment |
+
