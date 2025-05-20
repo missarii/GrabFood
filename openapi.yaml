@@ -278,3 +278,26 @@ paths:
         '200':
           description: Group order session created
 
+  /group-orders/{groupOrderId}/join:
+    post:
+      tags: [Group Orders]
+      summary: Join an existing group order
+      security:
+        - BearerAuth: []
+      parameters:
+        - name: groupOrderId
+          in: path
+          required: true
+          schema: { type: string, format: uuid }
+        - name: userId
+          in: query
+          required: true
+          schema: { type: string, format: uuid }
+        - name: displayName
+          in: query
+          required: true
+          schema: { type: string }
+      responses:
+        '200':
+          description: Joined successfully
+
