@@ -130,3 +130,12 @@ Every payment API call should include an `Idempotency-Key` header.
 
 ## 🚗 6. Driver Service (`driver-service`) — Port 8085
 
+**Database Tables:** `drivers`  
+**Kafka:** Produces `driver.location.updated`
+
+| Endpoint | Role |
+|---|---|
+| `POST /drivers` | Driver registration |
+| `PATCH /drivers/{id}/status` | Toggle OFFLINE/AVAILABLE/ON_JOB |
+| `POST /drivers/{id}/location` | GPS stream (called every 5-10 sec by app) |
+
