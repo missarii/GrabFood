@@ -114,3 +114,9 @@ Driver delivers
   └── PATCH /api/v1/deliveries/{id}/status?status=DELIVERED
         └── [Kafka: order.status.changed] ──► Notification: "Delivered!"
 
+Consumer leaves rating
+  └── POST /api/v1/ratings
+```
+
+---
+
