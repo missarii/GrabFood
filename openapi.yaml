@@ -301,3 +301,22 @@ paths:
         '200':
           description: Joined successfully
 
+  /group-orders/{groupOrderId}/lock:
+    post:
+      tags: [Group Orders]
+      summary: Lock the group order (host only)
+      security:
+        - BearerAuth: []
+      parameters:
+        - name: groupOrderId
+          in: path
+          required: true
+          schema: { type: string, format: uuid }
+        - name: requestingUserId
+          in: query
+          required: true
+          schema: { type: string, format: uuid }
+      responses:
+        '200':
+          description: Group locked
+
