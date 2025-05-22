@@ -92,3 +92,10 @@
 | **Kubernetes** | 1.28+ | Production container orchestration |
 | **Helm** | 3.x | Kubernetes application packaging and deployment |
 
+### Helm Chart Features
+- Deployments with CPU/memory resource requests and limits
+- `HorizontalPodAutoscaler` scales to 3× replicas on 70% CPU
+- Liveness and Readiness probes via `/actuator/health`
+- Kubernetes Secrets for database credentials
+- Nginx Ingress with TLS termination
+
