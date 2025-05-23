@@ -139,3 +139,12 @@ Every payment API call should include an `Idempotency-Key` header.
 | `PATCH /drivers/{id}/status` | Toggle OFFLINE/AVAILABLE/ON_JOB |
 | `POST /drivers/{id}/location` | GPS stream (called every 5-10 sec by app) |
 
+Each location update is published as a Kafka event so Delivery Service can compute ETAs in real-time.
+
+---
+
+## 📦 7. Delivery Service (`delivery-service`) — Port 8086
+
+**Database Tables:** `deliveries`, `driver_location_history`  
+**Kafka:** Consumes `order.paid`, `driver.location.updated`
+
