@@ -99,3 +99,7 @@
 - Kubernetes Secrets for database credentials
 - Nginx Ingress with TLS termination
 
+---
+
+## 🚀 CI/CD Pipeline
+
