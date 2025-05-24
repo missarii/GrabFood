@@ -320,3 +320,21 @@ paths:
         '200':
           description: Group locked
 
+  # ─── PAYMENTS ────────────────────────────────────────────────────────────
+  /payments/{orderId}/confirm:
+    post:
+      tags: [Payments]
+      summary: Confirm a payment (consumer action)
+      security:
+        - BearerAuth: []
+      parameters:
+        - name: orderId
+          in: path
+          required: true
+          schema: { type: string, format: uuid }
+      responses:
+        '200':
+          description: Payment confirmed, order moves to PAID
+        '400':
+          description: Already paid or payment not found
+
