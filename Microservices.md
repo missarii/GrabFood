@@ -148,3 +148,13 @@ Each location update is published as a Kafka event so Delivery Service can compu
 **Database Tables:** `deliveries`, `driver_location_history`  
 **Kafka:** Consumes `order.paid`, `driver.location.updated`
 
+### Auto-Dispatch
+On `order.paid`: creates Delivery record, assigns nearest available driver, sets ETA.
+
+### ETA Engine (Haversine Algorithm)
+`DriverLocationSnapshot` computes:
+```java
+double distKm = haversineDistanceKm(driverLat, driverLng, destLat, destLng);
+int etaMin = etaMinutes(distKm); // assumes 30 km/h average city speed
+```
+
