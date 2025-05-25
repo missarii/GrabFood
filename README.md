@@ -126,3 +126,11 @@ Consumer leaves rating
 - Clean bounded contexts per microservice
 - Rich domain entities with embedded business logic
 
+### ✅ Saga Pattern (Distributed Transactions)
+- `OrderSagaOrchestrator` listens to `order.paid` / `order.payment.failed`
+- Compensating transactions: auto-cancel on payment failure
+
+### ✅ Order State Machine
+- `OrderStateMachine` enforces valid transitions
+- Prevents illegal jumps (e.g., `CREATED → DELIVERED`)
+
