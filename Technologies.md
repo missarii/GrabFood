@@ -103,3 +103,13 @@
 
 ## 🚀 CI/CD Pipeline
 
+| Stage | Tool | Action |
+|---|---|---|
+| Source control | GitHub | Branch strategy: `develop` → staging, `main` → production |
+| Build & Test | GitHub Actions + Maven | `mvn clean verify` for all 10 services |
+| Security scan | OWASP Dependency Check | Vulnerability report on every build |
+| Image build | Docker Buildx | Multi-platform images pushed to GHCR |
+| Deploy staging | Helm + kubectl | Auto-deploy on `develop` push |
+| Deploy production | Helm Blue-Green | Manual approval gate, zero-downtime swap |
+| Health validation | curl Actuator | Rollback if health check fails |
+
