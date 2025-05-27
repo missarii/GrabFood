@@ -134,3 +134,11 @@ Consumer leaves rating
 - `OrderStateMachine` enforces valid transitions
 - Prevents illegal jumps (e.g., `CREATED → DELIVERED`)
 
+### ✅ Group Orders
+- Session-based group ordering with host control
+- Join/Lock/Place flow with participant management
+
+### ✅ Idempotent Payments
+- `IdempotencyRecord` entity prevents double-charges
+- Same request key always returns cached result
+
