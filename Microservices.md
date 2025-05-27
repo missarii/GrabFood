@@ -158,3 +158,11 @@ double distKm = haversineDistanceKm(driverLat, driverLng, destLat, destLng);
 int etaMin = etaMinutes(distKm); // assumes 30 km/h average city speed
 ```
 
+### Status Transitions
+Drivers call `PATCH /deliveries/{id}/status` to advance:
+`ASSIGNED → AT_RESTAURANT → PICKED_UP → ON_THE_WAY → DELIVERED`
+
+---
+
+## 🔔 8. Notification Service (`notification-service`) — Port 8087
+
