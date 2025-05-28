@@ -364,3 +364,14 @@ paths:
         - name: deliveryId
           in: path
           required: true
+          schema: { type: string, format: uuid }
+        - name: status
+          in: query
+          required: true
+          schema:
+            type: string
+            enum: [ASSIGNED, AT_RESTAURANT, PICKED_UP, ON_THE_WAY, DELIVERED, FAILED]
+      responses:
+        '200':
+          description: Status updated
+
