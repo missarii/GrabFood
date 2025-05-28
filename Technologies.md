@@ -113,3 +113,7 @@
 | Deploy production | Helm Blue-Green | Manual approval gate, zero-downtime swap |
 | Health validation | curl Actuator | Rollback if health check fails |
 
+---
+
+## 📊 Observability Stack (Production)
+
