@@ -166,3 +166,12 @@ Drivers call `PATCH /deliveries/{id}/status` to advance:
 
 ## 🔔 8. Notification Service (`notification-service`) — Port 8087
 
+**Kafka:** Consumes `order.created`, `order.paid`, `order.status.changed`  
+**No database** — purely event-driven
+
+| Trigger | Notification |
+|---|---|
+| `order.created` | "Your order has been placed!" |
+| `order.paid` | "Payment confirmed, merchant notified" |
+| `order.status.changed` | Real-time status updates (PREPARING, DELIVERED, etc.) |
+
