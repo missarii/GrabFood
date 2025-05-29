@@ -142,3 +142,12 @@ Consumer leaves rating
 - `IdempotencyRecord` entity prevents double-charges
 - Same request key always returns cached result
 
+### ✅ Promotion Engine
+- `PERCENTAGE`, `FIXED_AMOUNT`, `FREE_DELIVERY` discount types
+- Minimum order amount and maximum discount caps
+- Usage limits with atomic counters
+
+### ✅ ETA Calculation (Haversine)
+- `DriverLocationSnapshot.haversineDistanceKm()` computes real distances
+- `etaMinutes()` estimates arrival based on city traffic speed (30 km/h)
+
