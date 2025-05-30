@@ -117,3 +117,13 @@
 
 ## 📊 Observability Stack (Production)
 
+| Tool | Purpose |
+|---|---|
+| **Spring Boot Actuator** | Liveness, readiness, metrics, info endpoints |
+| **Micrometer** | JVM, HTTP, Kafka metrics instrumentation |
+| **Prometheus** | Metrics scraping (annotations on every pod) |
+| **Grafana** | Dashboards for latency, throughput, error rates |
+| **OpenTelemetry** | Distributed tracing instrumentation |
+| **Jaeger** | Trace visualization and service dependency maps |
+| **ELK Stack / Grafana Loki** | Centralized structured logging |
+
