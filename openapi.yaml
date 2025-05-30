@@ -375,3 +375,27 @@ paths:
         '200':
           description: Status updated
 
+  # ─── DRIVERS ────────────────────────────────────────────────────────────
+  /drivers/{driverId}/location:
+    post:
+      tags: [Drivers]
+      summary: Stream GPS location (called continuously by driver app)
+      security:
+        - BearerAuth: []
+      parameters:
+        - name: driverId
+          in: path
+          required: true
+          schema: { type: string, format: uuid }
+        - name: lat
+          in: query
+          required: true
+          schema: { type: number, format: double }
+        - name: lng
+          in: query
+          required: true
+          schema: { type: number, format: double }
+      responses:
+        '200':
+          description: Location event published to Kafka
+
