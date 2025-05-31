@@ -151,3 +151,12 @@ Consumer leaves rating
 - `DriverLocationSnapshot.haversineDistanceKm()` computes real distances
 - `etaMinutes()` estimates arrival based on city traffic speed (30 km/h)
 
+### ✅ Rating & Review System
+- Food rating + Delivery rating (1-5 stars)
+- Aggregate JPQL queries for merchant and driver averages
+
+### ✅ DevOps Pipeline
+- **Multi-stage Dockerfile** (Maven build → JRE-only runtime)
+- **GitHub Actions** CI/CD: Build → Test → Security Scan → Docker Push → Staging → Production Blue-Green deploy
+- **Helm Charts** with Deployments, Services, HPA, and Ingress (TLS)
+
