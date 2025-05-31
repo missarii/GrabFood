@@ -175,3 +175,12 @@ Drivers call `PATCH /deliveries/{id}/status` to advance:
 | `order.paid` | "Payment confirmed, merchant notified" |
 | `order.status.changed` | Real-time status updates (PREPARING, DELIVERED, etc.) |
 
+Integration points (ready to connect):
+- **Firebase Cloud Messaging (FCM)** — Push notifications
+- **Twilio** — SMS for OTP and delivery updates
+- **SendGrid** — Email receipts
+
+---
+
+## 🏷️ 9. Promotion Service (`promotion-service`) — Port 8088
+
