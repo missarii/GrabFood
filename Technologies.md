@@ -127,3 +127,4 @@
 | **Jaeger** | Trace visualization and service dependency maps |
 | **ELK Stack / Grafana Loki** | Centralized structured logging |
 
+**Key SLOs Monitored:**
