@@ -399,3 +399,20 @@ paths:
         '200':
           description: Location event published to Kafka
 
+  # ─── PROMOTIONS ──────────────────────────────────────────────────────────
+  /promotions:
+    post:
+      tags: [Promotions]
+      summary: Create a promotion code (MERCHANT / ADMIN)
+      security:
+        - BearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Promotion'
+      responses:
+        '200':
+          description: Promotion created
+
