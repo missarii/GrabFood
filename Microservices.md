@@ -184,3 +184,11 @@ Integration points (ready to connect):
 
 ## 🏷️ 9. Promotion Service (`promotion-service`) — Port 8088
 
+**Database Tables:** `promotions`
+
+| Discount Type | Behaviour |
+|---|---|
+| `PERCENTAGE` | e.g., 20% off food total |
+| `FIXED_AMOUNT` | e.g., RM 5 off |
+| `FREE_DELIVERY` | Waives delivery fee |
+
