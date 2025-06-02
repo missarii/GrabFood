@@ -160,3 +160,9 @@ Consumer leaves rating
 - **GitHub Actions** CI/CD: Build → Test → Security Scan → Docker Push → Staging → Production Blue-Green deploy
 - **Helm Charts** with Deployments, Services, HPA, and Ingress (TLS)
 
+---
+
+## 📖 API Documentation
+
+See [openapi.yaml](./openapi.yaml) for the complete OpenAPI 3.0 specification.
+
