@@ -128,3 +128,10 @@
 | **ELK Stack / Grafana Loki** | Centralized structured logging |
 
 **Key SLOs Monitored:**
+- Order creation p99 latency < 300ms
+- Payment success rate > 99.5%
+- Driver location stream lag < 2 seconds
+- Service availability > 99.9%
+
+---
+
