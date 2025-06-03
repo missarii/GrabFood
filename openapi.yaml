@@ -416,3 +416,24 @@ paths:
         '200':
           description: Promotion created
 
+  /promotions/apply:
+    post:
+      tags: [Promotions]
+      summary: Apply a promotion code to an order
+      security:
+        - BearerAuth: []
+      parameters:
+        - name: code
+          in: query
+          required: true
+          schema: { type: string }
+        - name: orderAmount
+          in: query
+          required: true
+          schema: { type: number, format: double }
+      responses:
+        '200':
+          description: Discount applied
+        '400':
+          description: Invalid or expired code
+
