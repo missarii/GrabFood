@@ -166,3 +166,9 @@ Consumer leaves rating
 
 See [openapi.yaml](./openapi.yaml) for the complete OpenAPI 3.0 specification.
 
+Import into [Swagger UI](https://editor.swagger.io/) or Postman for interactive testing.
+
+---
+
+## 🔒 Security
+
