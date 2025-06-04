@@ -192,3 +192,12 @@ Integration points (ready to connect):
 | `FIXED_AMOUNT` | e.g., RM 5 off |
 | `FREE_DELIVERY` | Waives delivery fee |
 
+**Business Rules:**
+- Minimum order amount check
+- Maximum discount cap
+- Usage limit with atomic counter increment
+- Time-bounded validity (startDate / endDate)
+- Merchant-specific or platform-wide promotions
+
+---
+
