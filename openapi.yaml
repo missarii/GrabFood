@@ -437,3 +437,20 @@ paths:
         '400':
           description: Invalid or expired code
 
+  # ─── RATINGS ─────────────────────────────────────────────────────────────
+  /ratings:
+    post:
+      tags: [Ratings]
+      summary: Submit a rating after delivery
+      security:
+        - BearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Rating'
+      responses:
+        '200':
+          description: Rating submitted
+
