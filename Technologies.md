@@ -135,3 +135,5 @@
 
 ---
 
+## 🧱 Design Patterns Applied
+
