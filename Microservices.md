@@ -201,3 +201,13 @@ Integration points (ready to connect):
 
 ---
 
+## ⭐ 10. Rating Service (`rating-service`) — Port 8089
+
+**Database Tables:** `ratings`
+
+| Endpoint | Purpose |
+|---|---|
+| `POST /ratings` | Submit food + delivery ratings (1-5) after order completes |
+| `GET /ratings/merchant/{id}/avg` | Merchant food quality aggregate |
+| `GET /ratings/driver/{id}/avg` | Driver delivery rating aggregate |
+
