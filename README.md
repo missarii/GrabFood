@@ -172,3 +172,13 @@ Import into [Swagger UI](https://editor.swagger.io/) or Postman for interactive 
 
 ## 🔒 Security
 
+- JWT tokens with role-based access (`CONSUMER`, `MERCHANT`, `DRIVER`, `ADMIN`)
+- BCrypt password hashing
+- Spring Security filter chain
+- OWASP Dependency Check in CI pipeline
+- HTTPS enforced at Ingress level (Let's Encrypt via cert-manager)
+
+---
+
+## 📊 Observability (Production)
+
