@@ -137,3 +137,16 @@
 
 ## 🧱 Design Patterns Applied
 
+| Pattern | Where Used |
+|---|---|
+| **Saga (Orchestration)** | `OrderSagaOrchestrator` — distributed transaction across Order + Payment + Delivery |
+| **State Machine** | `OrderStateMachine` — validated order lifecycle transitions |
+| **Repository Pattern** | Spring Data JPA repositories per aggregate |
+| **Event-Driven Architecture** | All cross-service communication via Kafka topics |
+| **Idempotency** | Payment service stores request keys to prevent duplicate charges |
+| **Database-per-Service** | Each microservice owns its own DB tables |
+| **API Gateway** | Single entry point with cross-cutting concerns (auth, rate limiting) |
+| **Blue-Green Deployment** | Zero-downtime production releases |
+| **CQRS-Ready** | Separate read/write paths can be added; event sourcing extensible |
+| **Haversine Distance** | `DriverLocationSnapshot` computes real-world km between GPS coordinates |
+
