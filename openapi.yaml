@@ -454,3 +454,24 @@ paths:
         '200':
           description: Rating submitted
 
+  /ratings/merchant/{merchantId}/avg:
+    get:
+      tags: [Ratings]
+      summary: Get average food rating for a merchant
+      parameters:
+        - name: merchantId
+          in: path
+          required: true
+          schema: { type: string, format: uuid }
+      responses:
+        '200':
+          description: Average rating
+
+# ─── COMPONENTS ────────────────────────────────────────────────────────────
+components:
+  securitySchemes:
+    BearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+
