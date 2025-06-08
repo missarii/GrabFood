@@ -182,3 +182,11 @@ Import into [Swagger UI](https://editor.swagger.io/) or Postman for interactive 
 
 ## 📊 Observability (Production)
 
+| Tool | Purpose |
+|---|---|
+| Micrometer + Prometheus | Metrics collection |
+| Grafana | Dashboards + alerting |
+| OpenTelemetry | Distributed tracing |
+| Jaeger | Trace visualization |
+| ELK / Loki | Centralized logging |
+
