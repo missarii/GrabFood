@@ -211,3 +211,14 @@ Integration points (ready to connect):
 | `GET /ratings/merchant/{id}/avg` | Merchant food quality aggregate |
 | `GET /ratings/driver/{id}/avg` | Driver delivery rating aggregate |
 
+Prevents duplicate ratings per order via unique-per-orderId check.
+
+---
+
+## 🔄 Kafka Event Map
+
+```
+order.created          ← order-service
+                       → payment-service (create PENDING intent)
+                       → notification-service (order placed alert)
+
