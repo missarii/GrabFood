@@ -150,3 +150,5 @@
 | **CQRS-Ready** | Separate read/write paths can be added; event sourcing extensible |
 | **Haversine Distance** | `DriverLocationSnapshot` computes real-world km between GPS coordinates |
 
+---
+
