@@ -475,3 +475,29 @@ components:
       scheme: bearer
       bearerFormat: JWT
 
+  schemas:
+    RegisterRequest:
+      type: object
+      required: [username, password, email]
+      properties:
+        username: { type: string }
+        password: { type: string }
+        email: { type: string, format: email }
+        role:
+          type: string
+          enum: [CONSUMER, MERCHANT, DRIVER, ADMIN]
+          default: CONSUMER
+
+    LoginRequest:
+      type: object
+      required: [username, password]
+      properties:
+        username: { type: string }
+        password: { type: string }
+
+    AuthResponse:
+      type: object
+      properties:
+        token: { type: string }
+        username: { type: string }
+
