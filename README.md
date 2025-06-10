@@ -190,3 +190,7 @@ Import into [Swagger UI](https://editor.swagger.io/) or Postman for interactive 
 | Jaeger | Trace visualization |
 | ELK / Loki | Centralized logging |
 
+---
+
+## 📁 Project Structure
+
