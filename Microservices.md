@@ -222,3 +222,8 @@ order.created          ← order-service
                        → payment-service (create PENDING intent)
                        → notification-service (order placed alert)
 
+order.paid             ← payment-service
+                       → order-service (Saga: PAID state)
+                       → delivery-service (auto-dispatch driver)
+                       → notification-service (payment confirmed)
+
