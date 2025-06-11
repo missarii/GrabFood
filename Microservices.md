@@ -227,3 +227,14 @@ order.paid             ← payment-service
                        → delivery-service (auto-dispatch driver)
                        → notification-service (payment confirmed)
 
+order.payment.failed   ← payment-service
+                       → order-service (Saga: CANCELLED + compensate)
+                       → notification-service (payment failed alert)
+
+order.status.changed   ← order-service (Saga)
+                       → notification-service (status push to consumer)
+
+driver.location.updated ← driver-service
+                         → delivery-service (ETA recalculation)
+```
+
