@@ -152,3 +152,14 @@
 
 ---
 
+## 📐 Non-Functional Requirements
+
+| Requirement | Target | Implementation |
+|---|---|---|
+| Availability | 99.9% | Multi-replica pods, HPA, multi-AZ K8s |
+| Order creation latency | p99 < 300ms | Spring Boot, optimized JPA queries |
+| Tracking update lag | < 2 seconds | Kafka low-latency streams |
+| Concurrent orders | 10,000+ | Horizontal scaling via HPA |
+| Payment safety | PCI-DSS ready | Idempotency + HTTPS + secret management |
+| Data privacy | PDPA/GDPR ready | User data isolated, deletable |
+
