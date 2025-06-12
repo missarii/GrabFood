@@ -517,3 +517,21 @@ components:
         id: { type: string, format: uuid }
         name: { type: string }
 
+    MenuItem:
+      type: object
+      properties:
+        id: { type: string, format: uuid }
+        name: { type: string }
+        description: { type: string }
+        price: { type: number, format: double }
+        available: { type: boolean }
+
+    OrderRequest:
+      type: object
+      required: [customerId, merchantId, foodAmount, deliveryFee]
+      properties:
+        customerId: { type: string, format: uuid }
+        merchantId: { type: string, format: uuid }
+        foodAmount: { type: number, format: double }
+        deliveryFee: { type: number, format: double }
+
