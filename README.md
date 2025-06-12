@@ -194,3 +194,14 @@ Import into [Swagger UI](https://editor.swagger.io/) or Postman for interactive 
 
 ## 📁 Project Structure
 
+```
+GrabFood/
+├── api-gateway/                    # Spring Cloud Gateway
+├── auth-service/                   # JWT Auth + User management
+├── merchant-service/               # Restaurant + Menu catalog
+├── order-service/                  # Orders + Saga + Group Orders
+├── payment-service/                # Payments + Idempotency
+├── driver-service/                 # Driver profiles + GPS
+├── delivery-service/               # Dispatch + ETA + Tracking
+├── notification-service/           # Kafka consumer for alerts
+├── promotion-service/              # Vouchers + Discount engine
