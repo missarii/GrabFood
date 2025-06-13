@@ -163,3 +163,5 @@
 | Payment safety | PCI-DSS ready | Idempotency + HTTPS + secret management |
 | Data privacy | PDPA/GDPR ready | User data isolated, deletable |
 
+---
+
