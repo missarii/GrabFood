@@ -238,3 +238,7 @@ driver.location.updated ← driver-service
                          → delivery-service (ETA recalculation)
 ```
 
+---
+
+## 🛡️ Security Model
+
