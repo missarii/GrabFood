@@ -205,3 +205,11 @@ GrabFood/
 ├── delivery-service/               # Dispatch + ETA + Tracking
 ├── notification-service/           # Kafka consumer for alerts
 ├── promotion-service/              # Vouchers + Discount engine
+├── rating-service/                 # Reviews + Aggregate ratings
+├── k8s/
+│   └── helm/grabfood/              # Helm charts for K8s
+│       ├── Chart.yaml
+│       ├── values.yaml
+│       └── templates/
+│           ├── deployments.yaml    # Deployments + HPA
+│           └── ingress.yaml        # Nginx Ingress + TLS
