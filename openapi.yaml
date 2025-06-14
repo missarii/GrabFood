@@ -535,3 +535,18 @@ components:
         foodAmount: { type: number, format: double }
         deliveryFee: { type: number, format: double }
 
+    Order:
+      type: object
+      properties:
+        id: { type: string, format: uuid }
+        orderNumber: { type: string }
+        customerId: { type: string, format: uuid }
+        merchantId: { type: string, format: uuid }
+        status:
+          type: string
+          enum: [CREATED, PAYMENT_PENDING, PAID, MERCHANT_ACCEPTED, PREPARING, READY_FOR_PICKUP, DRIVER_ASSIGNED, PICKED_UP, IN_TRANSIT, DELIVERED, COMPLETED, CANCELLED]
+        foodAmount: { type: number }
+        deliveryFee: { type: number }
+        totalAmount: { type: number }
+        createdAt: { type: string, format: date-time }
+
