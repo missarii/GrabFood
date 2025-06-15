@@ -242,3 +242,16 @@ driver.location.updated ← driver-service
 
 ## 🛡️ Security Model
 
+| Layer | Mechanism |
+|---|---|
+| Transport | HTTPS (TLS via cert-manager + Let's Encrypt) |
+| Authentication | JWT HS256, 24h expiry |
+| Authorization | Role-based (`CONSUMER`, `MERCHANT`, `DRIVER`, `ADMIN`) |
+| Password storage | BCrypt (strength 10) |
+| Payment safety | Idempotency keys prevent double-charges |
+| CI/CD | OWASP Dependency Check on every build |
+
+---
+
+## ☸️ Kubernetes Deployment
+
