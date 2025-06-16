@@ -213,3 +213,15 @@ GrabFood/
 │       └── templates/
 │           ├── deployments.yaml    # Deployments + HPA
 │           └── ingress.yaml        # Nginx Ingress + TLS
+├── .github/
+│   └── workflows/
+│       └── ci-cd.yml               # Full CI/CD pipeline
+├── docker-compose.yml              # Local dev infrastructure
+├── Dockerfile                      # Multi-stage build
+├── openapi.yaml                    # OpenAPI 3.0 spec (all APIs)
+├── pom.xml                         # Parent Maven POM
+├── README.md                       # This file
+├── Microservices.md                # Service-by-service breakdown
+└── technologies.md                 # Tech stack reference
+```
+
