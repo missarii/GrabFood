@@ -167,3 +167,13 @@
 
 ## 📦 Local Infrastructure (docker-compose.yml)
 
+```yaml
+Services:
+  postgres:15-alpine        → Port 5432  (all service databases)
+  redis:7-alpine            → Port 6379  (caching layer)
+  confluentinc/cp-kafka     → Port 9092  (event streaming)
+  confluentinc/cp-zookeeper → Port 2181  (Kafka coordination)
+  elasticsearch:8.9.0       → Port 9200  (search engine)
+```
+
+All connected on a shared `grabfood-network` Docker bridge network.
