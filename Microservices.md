@@ -255,3 +255,12 @@ driver.location.updated ← driver-service
 
 ## ☸️ Kubernetes Deployment
 
+**Helm Chart:** [`k8s/helm/grabfood/`](./k8s/helm/grabfood/)
+
+Each microservice gets:
+- `Deployment` with health probes (liveness + readiness via Actuator)
+- `Service` (ClusterIP)
+- `HorizontalPodAutoscaler` (scales 1x–3x replicas on CPU/memory)
+- Environment variables injected from Kubernetes Secrets
+
+**Production Ingress:** Nginx with TLS termination routes all traffic through API Gateway.
