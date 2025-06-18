@@ -225,3 +225,6 @@ GrabFood/
 └── technologies.md                 # Tech stack reference
 ```
 
+---
+
+*Built with Java 17, Spring Boot 3.2, Hibernate/JPA, Apache Kafka, PostgreSQL, Redis, Elasticsearch, Docker, Kubernetes, and GitHub Actions.*
