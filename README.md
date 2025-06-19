@@ -2,6 +2,19 @@
 ## Production-Grade Food Delivery Backend
 > *Backend architecture comparable to a 15-month enterprise engineering effort.*
 
+### 🗓️ 467 Unique Days to Build the Full Stack
+**From `9 March 2024` → `18 June 2025`**
+
+> **467 unique development days** were invested to design, build, test and ship the complete
+> **backend (10 microservices) + DevOps architecture (Docker · Kubernetes / Helm · GitHub Actions CI/CD)**
+> of this platform — one commit at a time.
+>
+> **⏱️ `467 days · 945 commits · 10 services · 1 production-grade platform`**
+
+![Development](https://img.shields.io/badge/Development-467_unique_days-blueviolet?style=for-the-badge)
+![Commits](https://img.shields.io/badge/Commits-945-blue?style=for-the-badge)
+![Microservices](https://img.shields.io/badge/Microservices-10-green?style=for-the-badge)
+
 [![CI/CD](https://img.shields.io/badge/CI/CD-GitHub_Actions-2088FF?logo=github-actions)](/.github/workflows/ci-cd.yml)
 [![Java](https://img.shields.io/badge/Java-17-ED8B00?logo=java)](https://openjdk.org/)
 [![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.2.x-6DB33F?logo=spring)](https://spring.io/projects/spring-boot)
